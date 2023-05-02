@@ -14,4 +14,4 @@ The values can be:
 * `LogVerbosity.Medium` - for logging few details for each file and few details about the task and 
 * `LogVerbosity.High` - for full logs - including different details and parser actions.
 
-The verbosity can be set in the constructor of the `DescribeCompiler` and by default it is `LogVerbosity.Low`. The verbosity can also be changed by setting by the `LogVerbosity Verbosity` property.
+The verbosity can be set in the constructor of the `DescribeCompiler` and by default it is set to Low. The verbosity can also be changed by setting by the `LogVerbosity Verbosity` property.
