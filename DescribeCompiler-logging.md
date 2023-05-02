@@ -1,5 +1,8 @@
 The describe compiler has an inbuilt logger that is responsible for logging runtime data.
 
+***
+
+### 1. Usage
 There are 4 delegates, and the user is expected to provide his own methods and assign them to those: 
 * `Action<string> LogError` - for logging fatal errors that terminate the current task,
 * `Action<string> LogInfo` - for logging additional information that is not very important,
@@ -8,6 +11,9 @@ There are 4 delegates, and the user is expected to provide his own methods and a
 
 There is also the `string Log` property where all the log entries accumulate and it can be used to retrieve the log text, preferably after the compilation of the current task.
 
+***
+
+### 2. Verbosity
 The logger also has verbosity level, represented by the `enum DescribeCompiler.LogVerbosity`. 
 The values can be: 
 * `LogVerbosity.Low`- for logging only filenames and fatal errors, 
