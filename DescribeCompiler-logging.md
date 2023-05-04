@@ -21,3 +21,10 @@ The values can be:
 * `LogVerbosity.High` - for full logs - including different details and parser actions.
 
 The verbosity can be set in the constructor of the `DescribeCompiler` and by default it is set to Low. The verbosity can also be changed by setting by the `LogVerbosity Verbosity` property.
+
+***
+
+### 3. Log examples
+* [low verbosity example log](DescribeCompiler-log-low-verbosity)
+* [medium verbosity example log](DescribeCompiler-log-medium-verbosity)
+* [high verbosity example log](DescribeCompiler-log-high-verbosity)
