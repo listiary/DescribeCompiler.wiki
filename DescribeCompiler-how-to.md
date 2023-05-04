@@ -1,3 +1,4 @@
+### 1. How to use
 The describe compiler API is very easy to use:
 
 1. Add a reference to the project or DLL
@@ -7,6 +8,7 @@ The describe compiler API is very easy to use:
 
 ***
 
+### 2. Example
 Below is an example of using the compiler API as described above:
 
 1. Create log handlers:  
