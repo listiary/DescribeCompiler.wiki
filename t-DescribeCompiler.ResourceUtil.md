@@ -1,4 +1,4 @@
-ResourceUtil is a simple static class module containing methods for retrieving embedded resources.  
+ResourceUtil is a simple static class module containing static methods for retrieving embedded resources.  
 
 * `byte[] ExtractResource_ByteArray(string filename)`  
 summary - Retrieve a byte array that is an embedded resource  
