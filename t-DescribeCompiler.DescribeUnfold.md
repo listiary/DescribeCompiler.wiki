@@ -1,4 +1,4 @@
-The describe unfold is he class that serves as an in-memory database, and plays the role of a syntax tree.
+The DescribeUnfold is a class that serves as an in-memory database, and plays the role of a syntax tree. The DescribeUnfold represents a parsed file, or a collection of parsed files. The unfold is what gets translated to the final output - HTML for example.
 
 * `Dictionary<string, List<string>> Productions`  
 This dictionary contains all the productions - keys are the ids of left hand side items, and values are lists of right hand side ids.  
