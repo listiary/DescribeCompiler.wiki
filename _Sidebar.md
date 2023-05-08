@@ -5,4 +5,5 @@
 [[u Compiler - Logging - Medium Verbosity |DescribeCompiler-logging-medium-verbosity]]  
 [[u Compiler - Logging - High Verbosity |DescribeCompiler-logging-high-verbosity]]  
 [[t Compiler - ResourceUtil |t-DescribeCompiler.ResourceUtil]]  
-[[t Compiler - Translations |t DescribeCompiler.Translations]]
+[[t Compiler - Translations |t DescribeCompiler.Translations]]  
+[[t Compiler - Optimizations |t DescribeCompiler.Optimizations]]
