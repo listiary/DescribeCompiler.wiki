@@ -1,0 +1,1 @@
+Links in describe are enclosed in square brackets. A single link consists of an URL, or an URL and a title that follows the URL, with a pipe "|" symbol between the title and the URL. One entry can have zero, one or more links, and each of those links might be enclosed in square brackets of its own, or there might be two or more links in one square brackets, divided by a comma.
