@@ -5,3 +5,10 @@ Decorators basically are some text enclosed in curly brackets. Decorators are us
 * `{comment}` - the comment decorator is a simple decorator used to make an entry green and italicized.
 
 * `{color|VALUE}` - the color decorator is a complex one, and is used for setting the fore-color of the text of the item it is applied to. VALUE is any CSS compatible color - either in the hex notation `#1234AA` or a named color like `limegreen`.
+
+***
+Using decorators:  
+![decorators1](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/77582d4a-3012-46fd-8b42-e72157640437)
+  
+Using decorators (added comments):  
+![decorators 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/bbf182bd-92ff-4b92-9184-bf0b46f0840d)
