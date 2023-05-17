@@ -1,4 +1,8 @@
 [[Home|]]  
+[[u Grammar - Lists | DescribeGrammar-lists]]  
+[[u Grammar - Tags | DescribeGrammar-tags]]  
+[[u Grammar - Addressing Schemes| DescribeGrammar-addressing-schemes]]  
+[[u Grammar - Comments | DescribeGrammar-comments]]  
 [[u Grammar - Links | DescribeGrammar-links]]  
 [[u Grammar - Decorators | DescribeGrammar-decorators]]  
 ***
@@ -7,6 +11,7 @@
 [[u Compiler - Logging - Low Verbosity |DescribeCompiler-logging-low-verbosity]]  
 [[u Compiler - Logging - Medium Verbosity |DescribeCompiler-logging-medium-verbosity]]  
 [[u Compiler - Logging - High Verbosity |DescribeCompiler-logging-high-verbosity]]  
+[[u Compiler - Templating |DescribeCompiler-templating]]  
 ***
 [[t Compiler - Unfold |t-DescribeCompiler.DescribeUnfold]]  
 [[t Compiler - Translations |t DescribeCompiler.Translations]]  
