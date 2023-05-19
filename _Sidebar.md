@@ -1,10 +1,10 @@
 [[Home|]]  
 [[u Grammar - Lists | DescribeGrammar-lists]]  
 [[u Grammar - Tags | DescribeGrammar-tags]]  
-[[u Grammar - Addressing Schemes| DescribeGrammar-addressing-schemes]]  
 [[u Grammar - Comments | DescribeGrammar-comments]]  
 [[u Grammar - Links | DescribeGrammar-links]]  
 [[u Grammar - Decorators | DescribeGrammar-decorators]]  
+[[u Grammar - Addressing Schemes| DescribeGrammar-addressing-schemes]]  
 [[u Grammar - Putting it all together | DescribeGrammar-overview]]  
 ***
 [[u Compiler - How to|DescribeCompiler-how-to]]  
