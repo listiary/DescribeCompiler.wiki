@@ -5,5 +5,6 @@ A list of directives and instructions for their use follows:
 `namespace` - The namespace directive is related to the dot notation addressing scheme. It is used to set the current namespace, which is then added as a prefix to tag ids (for more info see "Addressing schemes").  
   
 In the example below, we have a source file utilizing the verbosity directive to set parser log verbosity to high, and the namespace directive, indicating the current namespace under the dot notation addressing scheme.  
-
+  
+Example:  
 ![directives](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/f8b918ec-93af-4475-84f1-e7d9110e2cf1)
