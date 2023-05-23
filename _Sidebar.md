@@ -5,6 +5,7 @@
 [[Grammar - Decorators | DescribeGrammar-decorators]]  
 [[Grammar - Tags | DescribeGrammar-tags]]  
 [[Grammar - Addressing Schemes| DescribeGrammar-addressing-schemes]]  
+[[Grammar - Directives | DescribeGrammar-directives]]  
 [[Grammar - Putting it all together | DescribeGrammar-overview]]  
 ***
 [[u Compiler - How to|DescribeCompiler-how-to]]  
