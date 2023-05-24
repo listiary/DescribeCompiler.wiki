@@ -4,7 +4,7 @@
 [[Grammar - Links | DescribeGrammar-links]]  
 [[Grammar - Decorators | DescribeGrammar-decorators]]  
 [[Grammar - Tags | DescribeGrammar-tags]]  
-[[Grammar - Addressing Schemes| DescribeGrammar-addressing-schemes]]  
+[[Grammar - More on Tags| DescribeGrammar-tagging]]  
 [[Grammar - Directives | DescribeGrammar-directives]]  
 [[Grammar - Putting it all together | DescribeGrammar-overview]]  
 ***
