@@ -6,6 +6,9 @@
 [[Grammar - Tags | DescribeGrammar-tags]]  
 [[Grammar - More on Tags| DescribeGrammar-tagging]]  
 [[Grammar - Directives | DescribeGrammar-directives]]  
+[[Grammar - Dot Notation | DescribeGrammar-dot-notation]]  
+[[Grammar - Slash Notation | DescribeGrammar-slash-notation]]  
+[[Grammar - File-names | DescribeGrammar-filenames]]  
 [[Grammar - Putting it all together | DescribeGrammar-overview]]  
 ***
 [[u Compiler - How to|DescribeCompiler-how-to]]  
