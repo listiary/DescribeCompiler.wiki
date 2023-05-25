@@ -1,4 +1,7 @@
 [[Home|]]  
+[[Grammar How To|]]  
+[[Compiler How To|]]  
+***
 [[Grammar - Lists | DescribeGrammar-lists]]  
 [[Grammar - Comments | DescribeGrammar-comments]]  
 [[Grammar - Links | DescribeGrammar-links]]  
