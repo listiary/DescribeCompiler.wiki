@@ -9,7 +9,6 @@
 [[Grammar - Dot Notation | DescribeGrammar-dot-notation]]  
 [[Grammar - Slash Notation | DescribeGrammar-slash-notation]]  
 [[Grammar - Files | DescribeGrammar-filenames]]  
-[[Grammar - Putting it all together | DescribeGrammar-overview]]  
 ***
 [[u Compiler - How to|DescribeCompiler-how-to]]  
 [[u Compiler - Logging|DescribeCompiler-logging]]  
