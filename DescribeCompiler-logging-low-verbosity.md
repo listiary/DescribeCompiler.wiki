@@ -1,18 +1,2 @@
-Below is an example output on the low verbosity setting:
-
-***
-
-* `Initializing D#SCRIBE COMPILER v1.0`
-* `GOLD parser engine initialized`
-* `Verbosity set to: Low`
-* `Preloaded grammar: "Decorators v0.9"`
-* `------------------------`
-* `"C:\Users\User\Desktop\Lists\0_root.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Documentation\@documentation.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\@public.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\Science\informatics\software\keystrokeManuals\Heroes3HD.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\Science\informatics\software\machinesAndEmulators\@emulators.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\Science\informatics\software\games\videoGames.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\Science\informatics\software\games\NesGames.ds" - Ok`
-* `"C:\Users\User\Desktop\Lists\Public\Science\informatics\software\games\CodGames.ds" - Ok`
-* `------------------------`
+Below is an example output on the low verbosity setting:  
+![logs low verbosity](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/1006c3ee-422c-49eb-ac78-2e235af810d1)
