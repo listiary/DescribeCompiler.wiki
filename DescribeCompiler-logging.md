@@ -25,6 +25,6 @@ The verbosity can be set in the constructor of the `DescribeCompiler` and by def
 ***
 
 ### 3. Log examples
-* [low verbosity example log](DescribeCompiler-logging-low-verbosity)
-* [medium verbosity example log](DescribeCompiler-logging-medium-verbosity)
-* [high verbosity example log](DescribeCompiler-logging-high-verbosity)
+* [[low verbosity example log | DescribeCompiler-logging-low-verbosity]]
+* [[medium verbosity example log | DescribeCompiler-logging-medium-verbosity]]
+* [[high verbosity example log | DescribeCompiler-logging-high-verbosity]]
