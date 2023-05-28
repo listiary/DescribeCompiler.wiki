@@ -12,4 +12,6 @@ Multiple links:
 ![multiple links](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/08c512d3-75f5-443b-b872-c9cafb3ba999)
 
 ***
-_Interesting fact - In the early stages of the D#scribe language development it was possible write two or more links in the same square brackets, divided by a comma, but this functionality has been scraped as an unnecessary complication._
+_Interesting fact - In the early stages of the D#scribe language development it was possible write two or more links in the same square brackets, divided by a comma, but this functionality has been scraped as an unnecessary complication._  
+  
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-comments]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-decorators]]
