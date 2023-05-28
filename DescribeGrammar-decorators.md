@@ -12,3 +12,5 @@ Using decorators:
   
 Using decorators (added comments):  
 ![decorators 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/bbf182bd-92ff-4b92-9184-bf0b46f0840d)
+  
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-links]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tags]]
