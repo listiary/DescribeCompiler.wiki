@@ -11,3 +11,5 @@ It wouldn't make a whole lot of sense to have large describe list in a single fi
 3. Markers
 Markers are some symbols that are used at the beginning of a tag id to mark the item, thus adding functionality. For example, a tag id to an encrypted entry should start with a hash symbol (aka octothorpe) - `#`, although encryption (aka locks) is a feature that is not yet implemented.
 
+  
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tags]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]]
