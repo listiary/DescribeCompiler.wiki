@@ -3,4 +3,7 @@ Slash notation was the first addressing scheme used in the prototype of the desc
 * produces long tag ids
 * cross referencing requires implementation of `../../` up path
 * very fragile - renaming or rearranging of files breaks lists
-* not well suited for database integration
+* not well suited for database integration  
+  
+
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-dot-notation]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-filenames]]
