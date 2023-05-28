@@ -1,6 +1,6 @@
 [[Home|]]  
-[[Grammar How To|]]  
-[[Compiler How To|]]  
+[[Grammar How To | Grammar-How-To]]  
+[[Compiler How To | Compiler-How-To]]  
 [[Compiler Specification| Specification]]
 ***
 [[Grammar - Lists | DescribeGrammar-lists]]  
