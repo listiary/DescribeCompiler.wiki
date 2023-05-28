@@ -8,3 +8,6 @@ In the example below, we have a source file utilizing the verbosity directive to
   
 Example:  
 ![directives](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/f8b918ec-93af-4475-84f1-e7d9110e2cf1)
+
+  
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tagging]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-dot-notation]]
