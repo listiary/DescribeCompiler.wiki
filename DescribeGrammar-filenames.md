@@ -3,4 +3,7 @@ Like other programming languages, Describe has a file extension associated with 
 Some prefixes are also commonly added to Describe source file names, as by convention:  
 
 * "@" - at symbol indicates that the source file is a root one
-* "#" - hash symbol indicates that the file is encrypted
+* "#" - hash symbol indicates that the file is encrypted  
+  
+
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki]]
