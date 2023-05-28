@@ -20,4 +20,7 @@ file-path: `Public\Culture\@culture.ds`:
 ![dot notation 3](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/37f56df0-73c5-4c36-af26-ed149b4a5019)
 
 file-path: `Public\Science\@science.ds`:  
-![dot notation 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/6b5235a1-4c50-468f-b463-c14bfbf67479)
+![dot notation 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/6b5235a1-4c50-468f-b463-c14bfbf67479)  
+  
+
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]
