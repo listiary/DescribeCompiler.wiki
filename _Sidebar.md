@@ -12,13 +12,14 @@
 [[Grammar - Dot Notation | DescribeGrammar-dot-notation]]  
 [[Grammar - Slash Notation | DescribeGrammar-slash-notation]]  
 [[Grammar - Files | DescribeGrammar-filenames]]  
-***
-[[API Compiler - How to|ApiCompiler-how-to]]  
-[[API Compiler - Logging|DescribeCompiler-logging]]  
-[[API Compiler - Logging - Low Verbosity |DescribeCompiler-logging-low-verbosity]]  
-[[API Compiler - Logging - Medium Verbosity |DescribeCompiler-logging-medium-verbosity]]  
-[[API Compiler - Logging - High Verbosity |DescribeCompiler-logging-high-verbosity]]  
-[[API Compiler - Templating |DescribeCompiler-templating]]  
+***   
+[[CLI Compiler - How to| CliCompiler-how-to]]  
+[[API Compiler - How to| ApiCompiler-how-to]]  
+[[API Compiler - Logging| DescribeCompiler-logging]]  
+[[API Compiler - Logging - Low Verbosity | DescribeCompiler-logging-low-verbosity]]  
+[[API Compiler - Logging - Medium Verbosity | DescribeCompiler-logging-medium-verbosity]]  
+[[API Compiler - Logging - High Verbosity | DescribeCompiler-logging-high-verbosity]]  
+[[API Compiler - Templating | DescribeCompiler-templating]]  
 ***
 [[t Compiler - Unfold |t-DescribeCompiler.DescribeUnfold]]  
 [[t Compiler - Translations |t DescribeCompiler.Translations]]  
