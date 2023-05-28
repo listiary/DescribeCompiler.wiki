@@ -11,5 +11,6 @@ Compound list:
 ![compound list](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/73e8a25a-9d83-4943-8c5b-56a290e96742)
 
 Empty list:  
-![empty list](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/e6802a08-8020-4606-a773-4b5dbff4e480)
-
+![empty list](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/e6802a08-8020-4606-a773-4b5dbff4e480)  
+  
+[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/Grammar-How-To]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-comments]]
