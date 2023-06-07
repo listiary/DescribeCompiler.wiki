@@ -4,7 +4,7 @@ The describe compiler API is very easy to use:
 1. Add a reference to the project or DLL
 2. Create your handlers that will be used for logging
 3. Call the constructor in order to create the compiler class, passing your logging methods
-4. Call `bool ParseFile(FileInfo fileInfo, out string html)` to get result
+4. Call `bool ParseFolder(DirectoryInfo dirInfo, out string html)` to get result
 
 ***
 
