@@ -36,6 +36,7 @@ _We have 3 distinct regions (for a lack or a better word) here - 1) PRESET METHO
 **presetConsole()** - sets console dimensions and colors  
 **printLogo3(ConsoleColor logoColor)** - outputs the ASCII art logo with 3 dashes for shadow  
 **printLogo2(ConsoleColor logoColor)** - outputs the ASCII art logo with 2 dashes for shadow  
+**printLogo3Bicolor(ConsoleColor colorA, ConsoleColor colorB)** - outputs the ASCII art logo with 2 dashes for shadow in 2 alternating colors  
   
 ### ERROR HANDLING METHODS:
 **printExtTemplatesSuccess()** - outputs message saying that ext command was successfully completed  
