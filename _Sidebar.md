@@ -22,7 +22,7 @@
 [[API Compiler - Logging - High Verbosity | DescribeCompiler-logging-high-verbosity]]  
 [[API Compiler - Templating | DescribeCompiler-templating]]  
 ***
-[[t DescribeCompilerCLI |t-DescribeCompilerCLI]]
+[[t DescribeCompilerCLI |t-DescribeCompilerCLI]]  
 [[t Compiler - Unfold |t-DescribeCompiler.DescribeUnfold]]  
 [[t Compiler - Translations |t DescribeCompiler.Translations]]  
 [[t Compiler - Optimizations |t DescribeCompiler.Optimizations]]  
