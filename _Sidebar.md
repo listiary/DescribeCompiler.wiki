@@ -23,6 +23,7 @@
 [[API Compiler - Templating | DescribeCompiler-templating]]  
 ***
 [[t CLI |t-DescribeCompilerCLI]]  
+[[t CLI - Program |t-DescribeCompilerCLI.Program]]  
 [[t CLI - Messages |t-DescribeCompilerCLI.Messages]]  
 [[t Compiler - Unfold |t-DescribeCompiler.DescribeUnfold]]  
 [[t Compiler - Translations |t DescribeCompiler.Translations]]  
