@@ -5,8 +5,18 @@ _We have 3 distinct regions (for a lack or a better word) here - 1) PRESET METHO
 ### PRESET METHODS:  
 **presetConsole()** - sets console dimensions and colors  
 **printLogo3(ConsoleColor logoColor)** - outputs the ASCII art logo with 3 dashes for shadow  
+**printLogo3()** - outputs the ASCII art logo with 3 dashes for shadow, using the default color for text  
 **printLogo2(ConsoleColor logoColor)** - outputs the ASCII art logo with 2 dashes for shadow  
+**printLogo2()** - outputs the ASCII art logo with 2 dashes for shadow, using the default color for text  
 **printLogo3Bicolor(ConsoleColor colorA, ConsoleColor colorB)** - outputs the ASCII art logo with 2 dashes for shadow in 2 alternating colors  
+**printLogo3Bicolor()** - outputs the ASCII art logo with 2 dashes for shadow in 2 alternating colors, using the default color for text and the default color for info    
+  
+### PRESET METHODS - THEMES:  
+**SetDefaultTheme()** - sets default color theme  
+**SetVioletTheme()** - sets white/violet color theme  
+**SetCyanTheme()** - sets cyan/violet color theme  
+**SetLightBlueTheme()** - sets light blue/white color theme  
+**SetDarkBlueTheme()** - sets dark blue/dark gray color theme  
   
 ### ERROR HANDLING METHODS:
 **printExtTemplatesSuccess()** - outputs message saying that ext command was successfully completed  
