@@ -2,5 +2,5 @@ The `DescribeCompilerCLI.exe` is a command line wrapper around the `DescribeComp
 
 We have the main `Program` class, and the static class `Messages`. While the `Program` class contains the main logic, the `Messages` class contains all the methods responsible for outputting messages to the user.
   
-[[Messages | t-DescribeCompilerCLI.Messages]]  
-[[Messages | t-DescribeCompilerCLI.Program]]  
+[[Program | t-DescribeCompilerCLI.Program]]  
+[[Messages | t-DescribeCompilerCLI.Messages]]
