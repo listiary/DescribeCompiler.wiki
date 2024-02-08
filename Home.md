@@ -3,5 +3,4 @@ D#scribe is a domain specific language used to write and maintain complex data l
 Second-brain apps and some websites are some of the use cases, although anything that someone would rather think about in terms of lists is a good candidate.
 
 [[Learn to write D#SCRIBE code ➤ | Grammar-How-To]]  
-[[Learn to compile D#SCRIBE code ➤ | Compiler-How-To]]  
-[[View D#SCRIBE compiler specification ➤ | Specification]]  
+[[Learn to compile D#SCRIBE code ➤ | Compiler-How-To]]
