@@ -26,5 +26,5 @@ Also by convention, source files that are not ready to be compiled (aka draft fi
 hash symbol (aka octothorpe) might indicate that source file is encrypted.
 
 ### Links
-[[Next|/DescribeDocumentation/language/delimiter-mode]]  
-[[Prev|/DescribeDocumentation/language/slash-notation]]
+[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-delimiter-mode]]  
+[[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]] 
