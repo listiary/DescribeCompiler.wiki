@@ -15,6 +15,7 @@
 ***   
 [[CLI Compiler - How to| CliCompiler-how-to]]  
 [[API Compiler - How to| ApiCompiler-how-to]]  
+[[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
 [[output - low | Output‐l]]  
 [[output - medium | Output‐m]]  
