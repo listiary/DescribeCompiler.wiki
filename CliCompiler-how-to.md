@@ -65,6 +65,6 @@ The log verbosity of the app. Same as ```log-verbosity```. ```l``` or ```low``` 
 Specifies path of directory or file to output logs to. If not specified, logs will be outputted only to the console, which is the default.
 
 ### Links
-[Describe Compilation](/DescribeDocumentation/language/compile)<br> 
-[Use the API version](/DescribeDocumentation/language/compile/api)<br>
-[Use the AWS version](/DescribeDocumentation/language/compile/aws)
+[[Describe Compilation | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]  
+[[Use the API version | https://github.com/viktorchernev/DescribeCompiler/wiki/ApiCompiler-how-to]]  
+[[Use the AWS version | https://github.com/viktorchernev/DescribeCompiler/wiki/AwsCompiler-how-to]]  
