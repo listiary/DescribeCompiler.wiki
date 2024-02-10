@@ -23,4 +23,6 @@ file-path: `Public\Science\@science.ds`:
 ![dot notation 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/6b5235a1-4c50-468f-b463-c14bfbf67479)  
   
 
-[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]
+### Links
+[[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]]  
+[[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]  
