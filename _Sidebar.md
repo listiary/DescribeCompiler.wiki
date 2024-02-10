@@ -1,7 +1,6 @@
 [[Home|]]  
 [[Grammar How To | Grammar-How-To]]  
 [[Compiler How To | Compiler-How-To]]  
-[[Compiler Specification| Specification]]
 ***
 [[Grammar - Lists | DescribeGrammar-lists]]  
 [[Grammar - Comments | DescribeGrammar-comments]]  
@@ -21,11 +20,3 @@
 [[API Compiler - Logging - Medium Verbosity | DescribeCompiler-logging-medium-verbosity]]  
 [[API Compiler - Logging - High Verbosity | DescribeCompiler-logging-high-verbosity]]  
 [[API Compiler - Templating | DescribeCompiler-templating]]  
-***
-[[t CLI |t-DescribeCompilerCLI]]  
-[[t CLI - Program |t-DescribeCompilerCLI.Program]]  
-[[t CLI - Messages |t-DescribeCompilerCLI.Messages]]  
-[[t Compiler - Unfold |t-DescribeCompiler.DescribeUnfold]]  
-[[t Compiler - Translations |t DescribeCompiler.Translations]]  
-[[t Compiler - Optimizations |t DescribeCompiler.Optimizations]]  
-[[t Compiler - ResourceUtil |t-DescribeCompiler.ResourceUtil]]
