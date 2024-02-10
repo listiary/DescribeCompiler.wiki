@@ -49,10 +49,11 @@ The same as ```shorter``` but in reverse order. There are up to 5 levels availab
 
 ***
 Using decorators:  
-![decorators1](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/77582d4a-3012-46fd-8b42-e72157640437)
-  
+![decorators 1](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/c047a39e-0c64-4b43-8b00-fd5ff117336c)  
+
 Using decorators (added comments):  
-![decorators 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/bbf182bd-92ff-4b92-9184-bf0b46f0840d)
+![decorators 2](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/90c5a867-0e16-4dfb-a9f4-84b4ced92909)  
+
   
 ### Links
 [[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tags]]  
