@@ -24,5 +24,5 @@ file-path: `Public\Science\@science.ds`:
   
 
 ### Links
+[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]  
 [[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]]  
-[[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]  
