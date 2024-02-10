@@ -15,6 +15,7 @@
 ***   
 [[CLI Compiler - How to| CliCompiler-how-to]]  
 [[API Compiler - How to| ApiCompiler-how-to]]  
-[[API Compiler - Logging - Low Verbosity | DescribeCompiler-logging-low-verbosity]]  
-[[API Compiler - Logging - Medium Verbosity | DescribeCompiler-logging-medium-verbosity]]  
-[[API Compiler - Logging - High Verbosity | DescribeCompiler-logging-high-verbosity]]  
+***
+[[output - low | Output‐l]]  
+[[output - medium | Output‐m]]  
+[[output - high | Output‐h]]  
