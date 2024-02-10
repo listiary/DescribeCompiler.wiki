@@ -47,4 +47,4 @@ unsorted <<rnode>> ->> sleep,, religion,, cars;
 ```
 
 ### Links
-[Prev](/DescribeDocumentation/language/lists)
+[[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-filenames]]  
