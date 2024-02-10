@@ -6,4 +6,7 @@ Example:
 ***
 _Note - Nesting of comments is not supported, as in most major programming languages._  
   
-[[⮜ Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-lists]] | [[Next ➤|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-links]]
+### Links
+[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-links]]  
+[[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-lists]]  
+ 
