@@ -7,5 +7,4 @@ Second-brain apps and some websites are some of the use cases, although anything
 [[Learn to compile Describe code | Compiler-How-To]]<br>
 <br>
 [Browse Documentation](https://documentation.listiary.com/)<br>
-[Browse the Describe Library](https://library.listiary.com/)<br>
-<a href="https://library.listiary.com/" target="_blank">Browse the Describe Library</a>
+[Browse the Describe Library](https://library.listiary.com/)
