@@ -1,201 +1,147 @@
 Describe version 0.9, codenamed Decorators is the forth test version of the language. It introduced decorators - ```{color|tomato}{bold}```
 
-The GOLD parser grammar is given next<br>
-Keep in mind that the precompiler plays a role as well, and this cannot be seen from the grammar file.<br><br>
+The ANTLR4 parser grammar is given next<br><br>
 
 
 <span style="color:blue">_Describe 0.9 - Decorators_</span>
 ```
-! Attributes
-"Name" = 'D#SCRIBE markup Language'
-"Author" = 'DemonOfReason'
-"Version" = '0.3'
-"About" = 'D#SCRIBE Language'
-"Character Mapping" = 'Unicode'
-"Case Sensitive" = False
-"Start Symbol" = <scripture>
+/* Describe Markup Language
+ * version 0.9 (Decorators)
+ * Created by DemonOfReason and ChatGPT
+ * Finished on 16 June 2024 */
 
-! Comments
-Comment Start = '/*'
-Comment End = '*/'
-Comment Line = '//'
-Link Start = '['
-Link End = ']'
-Decorator Start = '{'
-Decorator End = '}'
-
-! Symbols
-Hyphen = '-'
-LeftArrow = '<'
-RightArrow = '>'
-Separator = ','
-Terminator = ';'
-!Star = '*'
-!FSlash = '/'
-!BSlash = '\'
-!LeftSquare = '['
-!RightSquare = ']'
-!LeftCurl = '{'
-!RightCurl = '}'
-
-! Escaped symbols
-EscapeHyphen = '\-'
-EscapeLeftArrow = '\<'
-EscapeRightArrow = '\>'
-EscapeLeftSquare = '\['
-EscapeRightSquare = '\]'
-EscapeLeftCurl = '\{'
-EscapeRightCurl = '\}'
-EscapeSeparator = '\,'
-EscapeTerminator = '\;'
-EscapeStar = '\*'
-EscapeFSlash = '\/'
-EscapeBSlash = '\\'
-
-! Text
-{SpecialCharacter} = ['{''}''['']''-''<''>'','';''*''/''\''\-''\<''\>''\,''\;''\*''\/''\\']
-{TextCharacter} = {Printable} - {SpecialCharacter}
-Text = {TextCharacter}+
+grammar Describe09;
 
 
-! Producer
-<producer>
-    ::= Hyphen RightArrow
-
-! Tagging
-<tag>
-    ::= LeftArrow <text> RightArrow
-
-<links>
-    ::= Link Link
-    | Link <links>
-
-<decorators>
-    ::= Decorator Decorator
-    | Decorator <decorators>
-
-
-
-
-! Text
-<text-chunk>
-    ::= Text
-    | EscapeHyphen
-    | EscapeLeftArrow
-    | EscapeRightArrow
-    | EscapeSeparator
-    | EscapeTerminator
-    | EscapeStar
-    | EscapeEscape
-    | EscapeFSlash
-    | EscapeBSlash
-    | EscapeLeftSquare
-    | EscapeRightSquare
-    | EscapeLeftCurl
-    | EscapeRightCurl
-
-<text-chunk-list>    
-    ::= <text-chunk> <text-chunk>    
-     | <text-chunk> <text-chunk-list>
-
-<text>     
-    ::= <text-chunk>    
-    | <text-chunk-list>
-   
+// Define lexer rules for white spaces. Linespace is the same but with new line - '\n'
+// ----------------------------------------------------------------------------------------------------------
+// ' ' 					: A space character.
+// '\r'					: A carriage return character (ASCII 13).
+// '\n'					: A newline character (ASCII 10).
+// '\t'					: A tab character (ASCII 9).
+// '\u000B'				: A vertical tab character (ASCII 11).
+// '\u000C'				: A form feed character (ASCII 12).
+// '\u0085'				: A next line (NEL) character (Unicode character U+0085).
+// '\u00A0'				: A non-breaking space (Unicode character U+00A0).
+// '\u1680'				: An ogham space mark (Unicode character U+1680).
+// '\u2000-\u200A'			: A range of en space to hair space (Unicode characters U+2000 to U+200A, inclusive).
+// '\u2028'				: A line separator (Unicode character U+2028).
+// '\u2029'				: A paragraph separator (Unicode character U+2029).
+// '\u202F'				: A narrow no-break space (Unicode character U+202F).
+// '\u205F'				: A medium mathematical space (Unicode character U+205F).
+// '\u3000'				: An ideographic space (Unicode character U+3000).
+// ----------------------------------------------------------------------------------------------------------
+fragment WHITESPACE			: [ \r\t\u000B\u000C\u0085\u00A0\u1680\u2000-\u200A\u2028\u2029\u202F\u205F\u3000] ;
+fragment LINESPACE			: [ \r\n\t\u000B\u000C\u0085\u00A0\u1680\u2000-\u200A\u2028\u2029\u202F\u205F\u3000] ;
 
 
-! Item
-<item>       
-    ::= <text>
-    | <text> <tag>
-    | <text> Link
-    | <text> <links>
-    | <text> Decorator
-    | <text> <decorators>
-    
-    | <text> <tag> Link
-    | <text> Link <tag>
-    | <text> <tag> <links>
-    | <text> <links> <tag>
+// Define lexer rules for comments
+LINE_COMMENT       			: '// ' .*? ('\r'? '\n' LINESPACE* | EOF) -> skip ;
+BLOCK_COMMENT       			: '/*' .*? ('*/' LINESPACE* | EOF) -> skip ;
+TAG					: '<' .+? '>' LINESPACE* ;
+LINK					: '[' .*? ']' LINESPACE* ;
+DECORATOR				: '{' .*? '}' LINESPACE* ;
 
-    | <text> <tag> Decorator
-    | <text> Decorator <tag>
-    | <text> <tag> <decorators>
-    | <text> <decorators> <tag>
-    
-    | <text> Link Decorator
-    | <text> Decorator Link
-    | <text> <links> Decorator
-    | <text> Decorator <links>
-    
-    | <text> Link <decorators>
-    | <text> <decorators> Link
-    | <text> <links> <decorators>
-    | <text> <decorators> <links>
+// Define lexer rules for other tokens
+HYPHEN					: '-' ;
+RIGHT_ARROW             		: '>' LINESPACE* ;
+LEFT_ARROW             			: '<' LINESPACE* ;
+RIGHT_SQUARE      			: ']' LINESPACE* ;
+RIGHT_CURL      			: '}' LINESPACE* ;
+SEPARATOR            			: ',' LINESPACE* ;
+TERMINATOR           			: ';' LINESPACE* ;
+FORWARD_SLASHES         		: '//' LINESPACE* ;
+FORWARD_SLASH               		: '/' LINESPACE* ;
+STAR					: '*' LINESPACE* ;
 
-    | <text> <tag> Link Decorator
-    | <text> <tag> <links> Decorator
-    | <text> <tag> Link <decorators>
-    | <text> <tag> <links> <decorators>
-    
-    | <text> Link <tag> Decorator
-    | <text> <links> <tag> Decorator
-    | <text> Link <tag> <decorators>
-    | <text> <links> <tag> <decorators>
+ESCAPE_ESCAPE        			: '\\\\' LINESPACE* ;
+ESCAPE_HYPHEN      			: '\\-' LINESPACE* ;
+ESCAPE_RIGHT_ARROW      		: '\\>' LINESPACE* ;
+ESCAPE_LEFT_ARROW      			: '\\<' LINESPACE* ;
+ESCAPE_RIGHT_SQUARE      		: '\\]' LINESPACE* ;
+ESCAPE_LEFT_SQUARE      		: '\\[' LINESPACE* ;
+ESCAPE_RIGHT_CURL      			: '\\}' LINESPACE* ;
+ESCAPE_LEFT_CURL     	 		: '\\{' LINESPACE* ;
+ESCAPE_SEPARATOR     			: '\\,' LINESPACE* ;
+ESCAPE_TERMINATOR    			: '\\;' LINESPACE* ;
+ESCAPE_LCOMMENT      			: '\\//' LINESPACE* ;
+ESCAPE_BCOMMENT      			: '\\/*' LINESPACE* ;
+ESCAPE               			: '\\' LINESPACE* ;
 
-    | <text> Link Decorator <tag>
-    | <text> <links> Decorator <tag>
-    | <text> Link <decorators> <tag>
-    | <text> <links> <decorators> <tag>
-    
-    | <text> <tag> Decorator Link
-    | <text> <tag> Decorator <links>
-    | <text> <tag> <decorators> Link
-    | <text> <tag> <decorators> <links>
 
-    | <text> Decorator <tag> Link
-    | <text> Decorator <tag> <links>
-    | <text> <decorators> <tag> Link
-    | <text> <decorators> <tag> <links>
-
-    | <text> Decorator Link <tag>
-    | <text> Decorator <links> <tag>
-    | <text> <decorators> Link <tag>
-    | <text> <decorators> <links> <tag>
+// Define lexer rule for data
+// Note: For some reason we don't need to escape '[' and '|'
+// and ANTLR does not like when we try to escape them
+fragment DATA_CHAR			: ~[{}[\]\-<>,;*/\\] ;
+DATA                			: DATA_CHAR+ ;
 
 
 
-! Expressions and more
-<item-or-expression>    
-    ::= <item>    
-    | <expression>
+// Define parser rules
+producer				: HYPHEN RIGHT_ARROW ;
 
-<item-or-expression-list>
-    ::= <item> Separator <item>
-    | <item> Separator <expression>
-    | <expression> <item>
-    | <expression> <expression>
-    
-    | <item> Separator <item-or-expression-list>
-    | <expression> <item-or-expression-list>
+text_chunk				: ESCAPE_ESCAPE
+					| ESCAPE_HYPHEN
+					| ESCAPE_RIGHT_ARROW
+					| ESCAPE_LEFT_ARROW
+					| ESCAPE_RIGHT_SQUARE
+					| ESCAPE_LEFT_SQUARE
+					| ESCAPE_RIGHT_CURL
+					| ESCAPE_LEFT_CURL
+					| ESCAPE_SEPARATOR
+					| ESCAPE_TERMINATOR
+					| ESCAPE_LCOMMENT
+					| ESCAPE_BCOMMENT
+					| ESCAPE
+					| HYPHEN
+							
+					| RIGHT_ARROW
+					| RIGHT_SQUARE
+					| RIGHT_CURL
+							
+					| FORWARD_SLASHES
+					| FORWARD_SLASH
+					| STAR
+					| DATA ;
 
-    
-    
 
-<expression>     
-    ::= <item> <producer> Terminator    
-    | <item> <producer> <item-or-expression> Terminator   
-    | <item> <producer> <item-or-expression-list> Terminator
-    | <item> <producer> <item-or-expression>
-    | <item> <producer> <item-or-expression-list>
 
-<expression-list>     
-    ::= <expression> <expression>    
-    | <expression> <expression-list>
+item 					: (text_chunk)+ (TAG)?
+					| (text_chunk)+ (LINK)+
+					| (text_chunk)+ (DECORATOR)+
+					| (text_chunk)+ (LINK)+ TAG
+					| (text_chunk)+ TAG (LINK)+
+					| (text_chunk)+ (DECORATOR)+ TAG
+					| (text_chunk)+ TAG (DECORATOR)+
+					| (text_chunk)+ (DECORATOR)+ (LINK)+
+					| (text_chunk)+ (LINK)+ (DECORATOR)+
+					| (text_chunk)+ TAG (DECORATOR)+ (LINK)+
+					| (text_chunk)+ (DECORATOR)+ TAG (LINK)+
+					| (text_chunk)+ (DECORATOR)+ (LINK)+ TAG
+					| (text_chunk)+ TAG (LINK)+ (DECORATOR)+
+					| (text_chunk)+ (LINK)+ TAG (DECORATOR)+
+					| (text_chunk)+ (LINK)+ (DECORATOR)+ TAG ;
 
-<scripture>     
-    ::= <expression>      
-    | <expression-list>
+
+expression 				: item producer item_or_expression_list TERMINATOR
+					| item producer item TERMINATOR
+					| item producer expression TERMINATOR
+					| item producer TERMINATOR ;
+
+
+item_or_expression_part			: item SEPARATOR
+					| expression (SEPARATOR)? ;
+
+
+item_or_expression_list 		: (item_or_expression_part)+ item 
+					| (item_or_expression_part)+ expression ;
+
+
+expression_list				: (expression)+ expression ;
+
+
+scripture 				: expression_list EOF
+					| expression EOF ;
 ```
 
 
