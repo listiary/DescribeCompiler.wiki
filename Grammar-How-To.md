@@ -28,6 +28,8 @@ This is a list of features that were once a part of the language but were deprec
 [[Slash Notation | DescribeGrammar-slash-notation]]  
 [[Delimiter Mode| DescribeGrammar-delimiter-mode]]   
 
-## Links
+
+
+### Links
 [[Next | DescribeGrammar-lists]]  
 
