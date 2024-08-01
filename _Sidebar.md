@@ -26,5 +26,5 @@
 [[Describe Links - v0.8 | DescribeGrammar-v08]]  
 [[Describe Decorators - v0.9 | DescribeGrammar-v09]]  
 [[Describe Lines - v1.0 | DescribeGrammar-v10]]  
-[[Describe Tildes - v1.1 | DescribeGrammar-v11]]  
+[[Describe Doubles - v1.1 | DescribeGrammar-v11]]  
 <br>
