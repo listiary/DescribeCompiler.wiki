@@ -1,4 +1,4 @@
-Describe version 1.0, codenamed Official is the first official version of the language. It introduced the "bi" delimiter mode and replace directives, as well as some new decorators. Also, the preprocessor for Describe 1.0 is much more complex then the ones for the previous test versions.
+Describe version 1.0, codenamed Lines (old Official) is the first official version of the language. It introduced the "bi" delimiter mode and replace directives, as well as some new decorators. Also, the preprocessor for Describe 1.0 is much more complex then the ones for the previous test versions.
 
 The GOLD parser grammar is given next<br>
 Keep in mind that the precompiler plays a role as well, and this cannot be seen from the grammar file.<br><br>
