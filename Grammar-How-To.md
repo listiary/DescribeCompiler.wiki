@@ -19,7 +19,8 @@ There are a few pre-release versions of the Describe language before the officia
 [[Describe Tags - v0.7 | DescribeGrammar-v07]]  
 [[Describe Links - v0.8 | DescribeGrammar-v08]]  
 [[Describe Decorators - v0.9 | DescribeGrammar-v09]]  
-[[Describe Official - v1.0 | DescribeGrammar-v10]]  
+[[Describe Lines - v1.0 | DescribeGrammar-v10]]  
+[[Describe Doubles - v1.1 | DescribeGrammar-v11]]  
 
 ## Deprecated Features
 
