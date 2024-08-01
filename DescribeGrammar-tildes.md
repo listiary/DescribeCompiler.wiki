@@ -4,11 +4,11 @@ The example below illustrate how to use inversions. In the first example, we use
 
 <br />
 Example (tilde inversions):<br />
-![example-tildes](https://github.com/user-attachments/assets/65b8c261-4574-42b5-bad8-b5198eac258b)
+[example-tildes](https://github.com/user-attachments/assets/65b8c261-4574-42b5-bad8-b5198eac258b)
 
 <br />
 Example (decorators):<br />
-![example-decorators](https://github.com/user-attachments/assets/7ac7894c-91e0-423d-931c-0d4d373b01f7)
+[example-decorators](https://github.com/user-attachments/assets/7ac7894c-91e0-423d-931c-0d4d373b01f7)
 
 ### Links
 [[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-filenames]]  
