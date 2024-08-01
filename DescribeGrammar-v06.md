@@ -1,7 +1,6 @@
 Describe version 0.6, codenamed Basics is the first test version of the language. It introduced the language in simple lists with separators ```,```, terminators ```;``` and production arrows ```->```.
 
-The GOLD parser grammar is given next<br>
-Keep in mind that the precompiler plays a role as well, and this cannot be seen from the grammar file.<br><br>
+The ANTLR4 parser grammar is given next.<br><br>
 
 <span style="color:blue">_Describe 0.6 - Basics_</span>
 ```
