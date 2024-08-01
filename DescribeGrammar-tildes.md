@@ -2,13 +2,15 @@ Tildes, aka “tilde inversions” or simply “inversions” are an alternative
 
 The example below illustrate how to use inversions. In the first example, we use inversions to add shorter versions to some items in a list, including the head. In the second example, we achieve the same with decorators:
 
-<br />
-Example (tilde inversions):<br />
-[example-tildes](https://github.com/user-attachments/assets/65b8c261-4574-42b5-bad8-b5198eac258b)
 
-<br />
+Example (tilde inversions):<br />
+![example-tildes](https://github.com/user-attachments/assets/3300cae9-6591-472a-a4d0-e7f1b8dab81e)
+
+
+
 Example (decorators):<br />
-[example-decorators](https://github.com/user-attachments/assets/7ac7894c-91e0-423d-931c-0d4d373b01f7)
+![example-decorators](https://github.com/user-attachments/assets/fdd1187e-7772-4e34-a94b-3ae9e2038f81)
+
 
 ### Links
 [[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-filenames]]  
