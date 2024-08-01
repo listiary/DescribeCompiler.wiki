@@ -4,4 +4,7 @@ Second-brain apps and some websites are some of the use cases, although anything
 
 ### Links
 [[Learn to write Describe code | Grammar-How-To]]<br>
-[[Learn to compile Describe code | Compiler-How-To]]
+[[Learn to compile Describe code | Compiler-How-To]]<br>
+<br>
+[Browse Documentation](https://documentation.listiary.com/)<br>
+[Browse the Describe Library](https://library.listiary.com/)
