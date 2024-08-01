@@ -21,6 +21,9 @@
 [[Grammar - Tildes | DescribeGrammar-tildes]]  
 [[Grammar - Files | DescribeGrammar-filenames]]  
 ***
+<!-- [[Grammar - Files | DescribeGrammar-slash-notation]]  -->
+<!-- [[Grammar - Files | DescribeGrammar-delimiter-mode]]  -->
+<!-- *** -->
 [[Describe Basics - v0.6 | DescribeGrammar-v06]]  
 [[Describe Tags - v0.7 | DescribeGrammar-v07]]  
 [[Describe Links - v0.8 | DescribeGrammar-v08]]  
