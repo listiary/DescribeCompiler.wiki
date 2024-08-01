@@ -18,9 +18,8 @@
 [[Grammar - More on Tags| DescribeGrammar-tagging]]  
 [[Grammar - Directives | DescribeGrammar-directives]]  
 [[Grammar - Dot Notation | DescribeGrammar-dot-notation]]  
-[[Grammar - Slash Notation | DescribeGrammar-slash-notation]]  
+[[Grammar - Tildes | DescribeGrammar-tildes]]  
 [[Grammar - Files | DescribeGrammar-filenames]]  
-[[Grammar - Delimiter Mode| DescribeGrammar-delimiter-mode]]  
 ***
 [[Describe Basics - v0.6 | DescribeGrammar-v06]]  
 [[Describe Tags - v0.7 | DescribeGrammar-v07]]  
