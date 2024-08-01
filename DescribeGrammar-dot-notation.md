@@ -17,5 +17,5 @@ file-path: `Public\Science\@science.ds`:
   
 
 ### Links
-[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation]]  
+[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tildes]]  
 [[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-directives]]  
