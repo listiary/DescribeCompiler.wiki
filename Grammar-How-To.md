@@ -26,10 +26,10 @@ There are a few pre-release versions of the Describe language before the officia
 This is a list of features that were once a part of the language but were deprecated and removed for various reasons:
 
 [[Slash Notation | DescribeGrammar-slash-notation]]  
-[[Delimiter Mode| DescribeGrammar-delimiter-mode]]   
+[[Delimiter Mode| DescribeGrammar-delimiter-mode]]<br /><br />   
 
 
-<br>
+
 ### Links
 [[Next | DescribeGrammar-lists]]  
 
