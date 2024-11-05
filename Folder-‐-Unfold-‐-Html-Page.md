@@ -62,7 +62,7 @@ The Describe compiler will populate a DescribeUnfold structure with data.
 
 ```
 DescribeUnfold unfold = new DescribeUnfold();
-bool result = compiler.ParseFolder(new DirectoryInfo(Datnik.input), unfold);
+bool result = compiler.ParseFolder(new DirectoryInfo(path), unfold);
 ```
 
 ### 5. Translate
