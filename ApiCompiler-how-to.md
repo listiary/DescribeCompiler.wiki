@@ -9,7 +9,7 @@ The Describe Compiler API is a software library, containing the de-facto compile
 Now we can compile Describe source code
 
 ### Examples
-The Describe Compiler is very straight-forward to implement. 
+The Describe Compiler is very straight-forward to implement.  
 A list of few chosen examples follows:
 
 [[ Folder - Unfold - Html Page |Folder-‐-Unfold-‐-Html-Page]]  
