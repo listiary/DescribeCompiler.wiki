@@ -1,13 +1,10 @@
 ### help
 
-<br>
 The help command is used to display usage / help message
 
-<br><br>
 ```DescribeCompilerCLI help```<br>
 ```DescribeCompilerCLI -h```<br>
 
-<br><br>
 <span style="color:orange">_help [ auto ] | -h [ auto ]_</span><br>
 
 * <span style="color:blue">**_auto_**</span><br>
