@@ -13,11 +13,3 @@ The auto flag specifies that the tool is being invoked from a script or a tool. 
 
 ## Links
 [[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]  
-[[parse-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---parse-file]]  
-[[parse-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---parse-folder]]  
-[[encrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---encrypt-file]]  
-[[decrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---decrypt-file]]  
-[[recrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---recrypt-file]]  
-[[encrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---encrypt-folder]]  
-[[decrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---decrypt-folder]]  
-[[recrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---recrypt-folder]]  
