@@ -18,7 +18,7 @@ A list of few chosen examples follows:
 [[ String - Abstract Syntax Tree ]]  
 
 
-### Links
+## Links
 [[Describe Compilation | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]  
 [[Use the CLI version | https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to]]  
 [[Use the AWS version | https://github.com/viktorchernev/DescribeCompiler/wiki/AwsCompiler-how-to]]  
