@@ -46,16 +46,17 @@ The constructor for the compiler takes verbosity and log handlers as optional ar
 ```
 DescribeCompiler.DescribeCompiler compiler =
 	new DescribeCompiler.DescribeCompiler(
-		Datnik.verbosity,
+		LogVerbosity.Low,
 		Messages.ConsoleLog,
 		Messages.ConsoleLogError,
 		Messages.ConsoleLogInfo,
 		Messages.ConsoleLogParseInfo);
 
 //settings
-DescribeCompiler.DescribeCompiler.PARSE_TOP_DIRECTORY_ONLY = Datnik.topOnly;
-DescribeCompiler.DescribeCompiler.PARSE_DS_ONLY = Datnik.dsOnly;
-DescribeCompiler.DescribeCompiler.STOP_ON_ERROR = Datnik.requireSuccess;
+compiler.PARSE_TOP_DIRECTORY_ONLY = false;
+compiler.PARSE_DS_ONLY = true;
+compiler.STOP_ON_ERROR = false;
+compiler.LanguageVersion = DescribeVersionNumber.Version10;
 ```
 
 ### 4. Compile
