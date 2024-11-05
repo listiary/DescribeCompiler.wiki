@@ -6,6 +6,12 @@
 [[CLI Compiler - How to - help| CliCompiler-how-to-‐-help]]  
 [[CLI Compiler - How to - parse-file| CliCompiler-how-to-‐-parse‐file]]  
 [[CLI Compiler - How to - parse-folder| CliCompiler-how-to-‐-parse‐folder]]  
+[[CLI Compiler - How to - encrypt-file| CliCompiler-how-to-‐-encrypt-file]]  
+[[CLI Compiler - How to - decrypt-file| CliCompiler-how-to-‐-decrypt-file]]  
+[[CLI Compiler - How to - recrypt-file| CliCompiler-how-to-‐-recrypt-file]]  
+[[CLI Compiler - How to - encrypt-folder| CliCompiler-how-to-‐-encrypt-folder]]  
+[[CLI Compiler - How to - decrypt-folder| CliCompiler-how-to-‐-decrypt-folder]]  
+[[CLI Compiler - How to - recrypt-folder| CliCompiler-how-to-‐-recrypt-folder]]  
 [[API Compiler - How to| ApiCompiler-how-to]]  
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
