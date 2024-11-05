@@ -1,16 +1,10 @@
 The Describe Compiler CLI is a text-based app that provides a command line interface for the API compiler, so that users can compile Describe source files on the command line. The app is licensed under the [AGPL v3](https://www.gnu.org/licenses/agpl-3.0) public license, and is currently available only for Windows, utilizing the .Net 8.0. Linux build will probably be available in the near future as well.
 
+_A list of commands:_
 
-## help
+[[help| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---help]]  
+[[parse-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---parse-file]]  
 
-```DescribeCompilerCLI help```<br>
-```DescribeCompilerCLI -h```<br>
-
-<span style="color:orange">_help [ auto ] | -h [ auto ]_</span><br>
-
-The help command is used to display usage / help message
-* <span style="color:blue">**_auto_**</span><br>
-The auto flag specifies that the tool is being invoked from a script or a tool. Essentially it removes stuff like changing console colors and prompts like ```Press any key to exit.```, as those can break or complicate automated scripts and tools.
 
 
 ## parse-file
