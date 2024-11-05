@@ -8,7 +8,7 @@ The Describe Compiler is very straight-forward to implement.
 A list of few chosen examples follows:
 
 [[ Folder - Unfold - Html Page |Folder-‐-Unfold-‐-Html-Page]]  
-[[ File - Unfold - Json document ]]  
+[[ File - Unfold - Json document |File-‐-Unfold-‐-Json-document]]  
 [[ String Array - Multiple Unfolds - Multiple Xml documents ]]  
 [[ String - Abstract Syntax Tree ]]  
 
