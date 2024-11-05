@@ -22,8 +22,8 @@ The auto flag specifies that the tool is being invoked from a script or a tool. 
 
 _parse-file PARSE_PATH RESULT_PATH
 [ input-password=INPUT_PASSWORD ][ output-password=OUTPUT_PASSWORD ][ log-password=LOG_PASSWORD ]
-[ language-version=<verb> | lang-ver=<verb> ][ translator=(TARGET_LANGUAGE|TRANSLATOR_NAME) ]
-[ beautify=<verb> ][ verbosity=<verb> | log-verbosity=<verb> ][ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=<verb> ][ censor ][ auto ]_
+[ language-version=&lt;verb&gt; | lang-ver=&lt;verb&gt; ][ translator=(TARGET_LANGUAGE|TRANSLATOR_NAME) ]
+[ beautify=&lt;verb&gt; ][ verbosity=&lt;verb&gt; | log-verbosity=&lt;verb&gt; ][ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=&lt;verb&gt; ][ censor ][ auto ]_
 
 The parse-file command is used to parse a single file. First we specify the command - ```parse-file```, followed by the source file to be parsed and the output file path. Anything after that is optional. If the output file path we specify is an existing file, it will be overwritten.
 
@@ -70,11 +70,11 @@ The CLI Transpiler now supports different color themes, via this flag. Expected 
 ```censor auto theme=DBLUE```<br>
 
 _parse-folder PARSE_PATH RESULT_PATH
-[ dsonly=<verb> ][ toponly=<verb> ][ onerror=<verb> ]
+[ dsonly=&lt;verb&gt; ][ toponly=&lt;verb&gt; ][ onerror=&lt;verb&gt; ]
 [ input-password=INPUT_PASSWORD ][ output-password=OUTPUT_PASSWORD ][ log-password=LOG_PASSWORD ]
-[ language-version=<verb> | lang-ver=<verb> ][ translator=(TARGET_LANGUAGE | TRANSLATOR_NAME) ]
-[ beautify=<verb> ][ verbosity=<verb> | log-verbosity=<verb> ]
-[ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=<verb> ][ censor ][ auto ]_
+[ language-version=&lt;verb&gt; | lang-ver=&lt;verb&gt; ][ translator=(TARGET_LANGUAGE | TRANSLATOR_NAME) ]
+[ beautify=&lt;verb&gt; ][ verbosity=&lt;verb&gt; | log-verbosity=&lt;verb&gt; ]
+[ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=&lt;verb&gt; ][ censor ][ auto ]_
 
 The parse-folder command is used to parse a directory full of Describe source files (.ds files). First we specify the command, followed by the source directory to be parsed and the output file path. Anything after that is optional.
 
@@ -113,6 +113,26 @@ Specifies path of directory or file to output logs to. If not specified, logs wi
 
 * <span style="color:blue">**_censor_**</span><br>
 The censor flag provides a way to cover up some sensitive data. For example, I might have a personal list that is absolutely fine for my use. However, if I need to share it publicly, I might want to edit out some of my private or sensitive information. The censor flag is just a way to do that. The way this works is that users use the ```{sensitive}```, ```{secret}``` and ```{hidden}``` decorators in their describe source code, and when they need to get a censored output, they use the ```censor``` flag. ```{sensitive}``` entries will have every character that is not a whitespace replaced with a question mark. ```{secret}``` and ```{hidden}``` will completely hide the data - ```{secret}``` will produce a random number of black squares and ```{hidden}``` will produce some random-length gibberish text. This is implemented per translator though, and not every translator might support this flag. Currently it is supported only in the inbuilt HTML translators.
+
+* <span style="color:blue">**_auto_**</span><br>
+The auto flag specifies that the tool is being invoked from a script or a tool. Essentially it removes stuff like changing console colors and prompts like ```Press any key to exit.```, as those can break or complicate automated scripts and tools.
+
+* <span style="color:blue">**_theme_**</span><br>
+The CLI Transpiler now supports different color themes, via this flag. Expected values are: ```DBLUE```, ```LBLUE```, ```GREEN```, ```PASTEL```, ```EARTH```, ```CONTRAST```, ```DEFAULT```, ```VIOLET``` and ```CYAN```.
+
+
+## encrypt-file
+
+```DescribeCompilerCLI encrypt-file "C:\parse\path\input\input.ds" "C:\result\path\input\input.denc"```<br>
+```password="qwerty123" auto```<br>
+
+_encrypt-file PLAIN_PATH ENCRYPTED_PATH password=PASSWORD
+[ auto ][ theme=&lt;verb&gt; ]_
+
+The encrypt-file command is used to, well, encrypt a file. First we specify the command, followed by the source file to be encrypted and the output file path, that should end with ".denc" file extension, if we plan on parsing the file. Anything after that is optional.
+
+* <span style="color:blue">**_password_**</span><br>
+The  password that will be used to encrypt the file.
 
 * <span style="color:blue">**_auto_**</span><br>
 The auto flag specifies that the tool is being invoked from a script or a tool. Essentially it removes stuff like changing console colors and prompts like ```Press any key to exit.```, as those can break or complicate automated scripts and tools.
