@@ -3,6 +3,7 @@
 [[Compiler How To | Compiler-How-To]]  
 ***   
 [[CLI Compiler - How to| CliCompiler-how-to]]  
+[[CLI Compiler - How to - help| CliCompiler-how-to-‐-help]]  
 [[API Compiler - How to| ApiCompiler-how-to]]  
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
