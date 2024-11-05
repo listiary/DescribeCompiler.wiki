@@ -72,16 +72,17 @@ Construct a translator of a desired type and translate the populated DescribeUnf
 If result is not ```null``` then the translation process was successful, so save the resulted string to file.
 
 ```
-DescribeTranslator translator = 
-	new JsonTranslator(
-		Messages.ConsoleLog,
-		Messages.ConsoleLogError,
-		Messages.ConsoleLogInfo);
+HtmlPageTranslator translator = 
+	new HtmlPageTranslator(
+		ConsoleLog,
+		ConsoleLogError,
+		ConsoleLogParseInfo);
+translator.IsCensored = true;
 
-string result = translator.TranslateUnfold(unfold);
+string? result = translator.TranslateUnfold(unfold);
 if (result != null)
 {
-	File.WriteAllText(@"C:\result\path\output.json", result);
+	File.WriteAllText(@"C:\result\path\output.html", result);
 }
 ```
 
