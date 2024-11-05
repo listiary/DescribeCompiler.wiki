@@ -1,4 +1,3 @@
-## Folder - Unfold - Html Page  
 This example shows how to parse a folder of Describe source files to an Unfold and then translate the unfold to an HTML page.
 
 ### 1. Add a reference
