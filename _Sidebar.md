@@ -4,6 +4,8 @@
 ***   
 [[CLI Compiler - How to| CliCompiler-how-to]]  
 [[CLI Compiler - How to - help| CliCompiler-how-to-‐-help]]  
+[[CLI Compiler - How to - parse-file| CliCompiler-how-to-‐-parse‐file]]  
+[[CLI Compiler - How to - parse-folder| CliCompiler-how-to-‐-parse‐folder]]  
 [[API Compiler - How to| ApiCompiler-how-to]]  
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
