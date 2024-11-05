@@ -44,3 +44,7 @@ The auto flag specifies that the tool is being invoked from a script or a tool. 
 
 * <span style="color:blue">**_theme_**</span><br>
 The CLI Transpiler now supports different color themes, via this flag. Expected values are: ```DBLUE```, ```LBLUE```, ```GREEN```, ```PASTEL```, ```EARTH```, ```CONTRAST```, ```DEFAULT```, ```VIOLET``` and ```CYAN```.
+
+
+## Links
+[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]
