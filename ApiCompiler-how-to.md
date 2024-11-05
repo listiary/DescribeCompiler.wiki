@@ -6,7 +6,7 @@ The Describe Compiler is verry stright-forward to implement.
 You can either download the [Visual Studio project](https://github.com/viktorchernev/DescribeCompiler/tree/master/DescribeTranspiler) or the compiled dll file from the last release from [here](https://github.com/viktorchernev/DescribeCompiler/releases/), and reference it in your .Net project.
 
 ### 2. Create log handlers
-Create handler methods that are used for logging data. This is how we are going to get output from the parser. In the example below, we are creating methods that will log data to the console in different colors.
+Create handler methods that are used for logging data. This is how we are going to get logs from the parser. In the example below, we are creating methods that will log data to the console in different colors.
 
 ```
 //log text
