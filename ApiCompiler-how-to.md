@@ -1,7 +1,41 @@
 The Describe Compiler API is a software library, containing the de-facto compiler for the Describe Markup Language, as well as some translators for different target languages . It is a .Net dll that targets .Net 8.0 and is licensed under the [AGPL v3](https://www.gnu.org/licenses/agpl-3.0) public license.
 
 ### Оverview
-The actual Describe Compiler is a class ```DescribeCompiler``` in the ```DescribeTranspiler``` namespace. The ```DescribeCompiler``` takes ```Action<string>``` log handlers to log data, so the first thing we probably want to do is to create one or a few log-handler methods, or we will not be able to see any output from our compiler. After that, we create the ```DescribeCompiler``` class and pass the handlers in the constructor (we can also set the handlers later). Next, we set up some settings of the compiler, if needed. All that done, we are now ready to compile Describe source code. 
+
+1. Typically, a person would create an instance of the ```DescribeCompiler``` class, set it up, and use some of its methods to parse Describe source code, producing either an Unfold table or an Abstract Syntax Tree. Then, he/she would create an instance of a Translator class, set it up, and use it to translate the Unfold table or Abstract Syntax Tree to some desired output. Alternatively, he/she might use this Unfold or Abstract Syntax Tree classes in a C# project, directly.
+
+```
+namespace DescribeTranspiler
+	DescribeCompiler
+
+namespace DescribeTranspiler.Translators
+
+	HtmlPageTranslator : DescribeUnfoldTranslator
+	HtmlBasicTranslator : DescribeUnfoldTranslator
+	JsonBasicTranslator : DescribeUnfoldTranslator
+	JsonListiaryTranslator : DescribeUnfoldTranslator
+	XmlBasicTranslator : DescribeUnfoldTranslator
+	SqlFileFillTranslator : DescribeUnfoldTranslator
+```
+
+2. The actual Describe Compiler is a class ```DescribeCompiler``` in the ```DescribeTranspiler``` namespace. The ```DescribeCompiler``` takes ```Action<string>``` log handlers to log data, so the first thing we probably want to do is to create one or a few log-handler methods, or we will not be able to see any output from our compiler. After that, we create the ```DescribeCompiler``` class and pass the handlers in the constructor (we can also set the handlers later).
+
+```
+DescribeCompiler
+
+	// Add your method for logging info here
+	public Action<string> LogInfo;
+
+	// Add your method for logging errors here
+	public Action<string> LogError;
+
+	// Add your method for logging text here
+	public Action<string> LogText;
+
+	// Add your method for logging parser data here
+	public Action<string> LogParserInfo;
+```
+
 
 ### Examples
 The Describe Compiler is very straight-forward to implement.  
