@@ -2,6 +2,7 @@ The Describe Compiler API is a software library, containing the de-facto compile
 
 ### Оverview
 
+
 1. Typically, a person would create an instance of the ```DescribeCompiler``` class, set it up, and use some of its methods to parse Describe source code, producing either an Unfold table or an Abstract Syntax Tree. Then, he/she would create an instance of a Translator class, set it up, and use it to translate the Unfold table or Abstract Syntax Tree to some desired output. Alternatively, he/she might use this Unfold or Abstract Syntax Tree classes in a C# project, directly.
 
 ```
@@ -17,6 +18,7 @@ namespace DescribeTranspiler.Translators
 	XmlBasicTranslator : DescribeUnfoldTranslator
 	SqlFileFillTranslator : DescribeUnfoldTranslator
 ```
+
 
 2. The actual Describe Compiler is a class ```DescribeCompiler``` in the ```DescribeTranspiler``` namespace. The ```DescribeCompiler``` takes ```Action<string>``` log handlers to log data, so the first thing we probably want to do is to create one or a few log-handler methods, or we will not be able to see any output from our compiler. After that, we create the ```DescribeCompiler``` class and pass the handlers in the constructor (we can also set the handlers later).
 
@@ -35,6 +37,34 @@ DescribeCompiler
 	// Add your method for logging parser data here
 	public Action<string> LogParserInfo;
 ```
+
+
+3. Next, we set up some settings of the compiler, if needed.
+
+```
+DescribeCompiler
+
+	// Weather to parse only .ds files, or all the files in a directory.
+    public bool PARSE_DS_ONLY = true;
+
+    // Weather to parse files in all sub-directories or only in the top directory.
+    public bool PARSE_TOP_DIRECTORY_ONLY = false;
+
+    // Weather to stop if there is an error in source code, or skip the file and continue parsing.
+    public bool STOP_ON_ERROR = false;
+
+    // The logging verbosity level
+    public LogVerbosity Verbosity get; set;
+
+	// Gets or sets current language to be used during parsing
+    public DescribeVersionName LanguageName get; set;
+
+    // Gets or sets current language to be used during parsing
+    public DescribeVersionNumber LanguageVersion get; set;
+```
+
+4. After all this is done, we are ready to compile Describe source code.
+We have a bunch of options to choose from here, both in terms of input and output.
 
 
 ### Examples
