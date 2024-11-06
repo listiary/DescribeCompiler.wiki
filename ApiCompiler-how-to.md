@@ -1,5 +1,17 @@
 The Describe Compiler API is a software library, containing the de-facto compiler for the Describe Markup Language, as well as some translators for different target languages . It is a .Net dll that targets .Net 8.0 and is licensed under the [AGPL v3](https://www.gnu.org/licenses/agpl-3.0) public license.
 
+
+### Examples
+The Describe Compiler is very straight-forward to implement.  
+A list of few chosen examples follows:
+
+[[ Folder - Unfold - Html Page |Example‐1]]  
+[[ File - Unfold - Json document |Example‐2]]  
+[[ String Array - Multiple Unfolds - Multiple Xml documents |Example‐3]]  
+[[ String Array - Multiple Unfolds - Multiple Xml documents (with filenames) |Example‐4]]  
+[[ String - Abstract Syntax Tree |Example‐5]]  
+
+
 ### Оverview
 
 
@@ -69,6 +81,8 @@ As for the input, we can parse a single file, or we can parse a folder full of s
 As for the output, we can choose from an Unfold and an AST output. We also have the option to output a ```List<DescribeUnfold>```, given that we are parsing a multi-string / multi-file input, which is the same as bulk-parsing single source code files.
 
 ```
+DescribeCompiler
+
     // Translate a folder of Describe source files to an Unfold
     public bool ParseFolder(DirectoryInfo dirInfo, ref DescribeUnfold unfold)
 
@@ -116,16 +130,67 @@ As for the output, we can choose from an Unfold and an AST output. We also have 
 
 5. Properties
 
+The Properties of the DescribeCompiler hold valuable data about the parsing operation that you can retrieve.
 
-### Examples
-The Describe Compiler is very straight-forward to implement.  
-A list of few chosen examples follows:
+```
+DescribeCompiler
 
-[[ Folder - Unfold - Html Page |Example‐1]]  
-[[ File - Unfold - Json document |Example‐2]]  
-[[ String Array - Multiple Unfolds - Multiple Xml documents |Example‐3]]  
-[[ String Array - Multiple Unfolds - Multiple Xml documents (with filenames) |Example‐4]]  
-[[ String - Abstract Syntax Tree |Example‐5]]  
+    // Get Compiler log
+    public string Log get; set;
+	
+    // Info
+
+    // Get the name of the Compiler that is currently being used
+    public static string CompilerName get;
+
+    // Get the version of the Compiler that is currently being used
+    public static string CompilerVersion get;
+
+    // Get the name of the grammar that is currently loaded in the compiler and will be used for parsing
+    public string GrammarName get;
+
+    // Get the version of the grammar that is currently loaded in the compiler and will be used for parsing
+    public string GrammarVersion get;
+
+    // Get the name with version of the grammar that is currently loaded in the compiler and will be used for parsing
+    public string GrammarFullName get;
+
+
+    // Statistics
+
+    // Get wether the current Transpiler is initialized.
+    public bool IsInitialized get;
+
+    // Get wether the current Transpiler has been used.
+    public bool IsUsed get;
+
+    // Gets the number of parsed files in the current operation
+    public int FileCount get;
+
+    // Gets the number of folders parsed in the current operation
+    public int FolderCount get;
+
+    // Gets the number of files successfully parsed in the current operation
+    public int ParsedFileCount get;
+
+    // Gets the number of files failed to parse in the current operation
+    public int FailedFileCount get;
+
+    // Gets the number of characters red in the current operation
+    public int CharacterCount get;
+
+    // Gets the number of produced tokens in the current operation
+    public int TokenCount get;
+
+    // Gets the number of parsed reductions in the current operation
+    public int ReductionCount get;
+
+    // Gets the number of exceptions thrown in the current operation
+    public int ErrorCount get;
+```
+
+
+6. The ```DescribeUnfold``` is a kind of a
 
 
 ## Links
