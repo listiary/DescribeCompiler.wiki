@@ -146,13 +146,16 @@ DescribeCompiler
     // Get the version of the Compiler that is currently being used
     public static string CompilerVersion { get; }
 
-    // Get the name of the grammar that is currently loaded in the compiler and will be used for parsing
+    // Get the name of the grammar that is currently loaded
+	//in the compiler and will be used for parsing
     public string GrammarName { get; }
 
-    // Get the version of the grammar that is currently loaded in the compiler and will be used for parsing
+    // Get the version of the grammar that is currently loaded 
+	//in the compiler and will be used for parsing
     public string GrammarVersion { get; }
 
-    // Get the name with version of the grammar that is currently loaded in the compiler and will be used for parsing
+    // Get the name with version of the grammar that is currently loaded 
+	//in the compiler and will be used for parsing
     public string GrammarFullName { get; }
 
 
@@ -265,6 +268,9 @@ public struct DescribeDecorator
     // Gets or sets the optional category of the decorator.
     public string? Category { get; set; }
 ```
+
+
+7. The Ast (Abstract Syntax Tree) on the other hand is a way to represent a Describe source code file by capturing all its aspects in a syntax tree. It is good for tasks related to code manipulation, but is poor in terms of data extraction. It is significantly more complex then the Unfold. Classes in the tree, also called Nodes are created by a factory class - ```AstFactory```. I will not provide a map of the classes here, as working with Describe code is a large topic on its own, but I will say that it is relatively straight-forward and we will cover it in the future.
 
 
 ## Links
