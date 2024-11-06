@@ -16,6 +16,7 @@
 [[API Compiler - How to| ApiCompiler-how-to]]  
 [[API Compiler - How to - Example 1| Folder-‐-Unfold-‐-Html-Page]]  
 [[API Compiler - How to - Example 2| File-‐-Unfold-‐-Json-document]]  
+[[API Compiler - How to - Example 3 | String-Array-‐-Multiple-Unfolds-‐-Multiple-Xml-documents]]  
 
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
