@@ -14,9 +14,11 @@
 [[CLI Compiler - How to - recrypt-folder| CliCompiler-how-to-‐-recrypt-folder]]  
 
 [[API Compiler - How to| ApiCompiler-how-to]]  
-[[API Compiler - How to - Example 1| Folder-‐-Unfold-‐-Html-Page]]  
-[[API Compiler - How to - Example 2| File-‐-Unfold-‐-Json-document]]  
-[[API Compiler - How to - Example 3 | String-Array-‐-Multiple-Unfolds-‐-Multiple-Xml-documents]]  
+[[API Compiler - How to - Example 1| Example-1]]  
+[[API Compiler - How to - Example 2| Example-2]]  
+[[API Compiler - How to - Example 3 | Example-3]]  
+[[API Compiler - How to - Example 4 | Example-4]]  
+[[API Compiler - How to - Example 5 | Example-5]]  
 
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
 ***
