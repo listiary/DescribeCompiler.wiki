@@ -7,10 +7,11 @@ The actual Describe Compiler is a class ```DescribeCompiler``` in the ```Describ
 The Describe Compiler is very straight-forward to implement.  
 A list of few chosen examples follows:
 
-[[ Folder - Unfold - Html Page |Folder-‐-Unfold-‐-Html-Page]]  
-[[ File - Unfold - Json document |File-‐-Unfold-‐-Json-document]]  
-[[ String Array - Multiple Unfolds - Multiple Xml documents |String-Array-‐-Multiple-Unfolds-‐-Multiple-Xml-documents]]  
-[[ String - Abstract Syntax Tree ]]  
+[[ Folder - Unfold - Html Page |Example-1]]  
+[[ File - Unfold - Json document |Example-2]]  
+[[ String Array - Multiple Unfolds - Multiple Xml documents |Example-3]]  
+[[ String Array - Multiple Unfolds - Multiple Xml documents (with filenames) |Example-4]]  
+[[ String - Abstract Syntax Tree |Example-5]]  
 
 
 ## Links
