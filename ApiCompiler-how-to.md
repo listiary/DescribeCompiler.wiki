@@ -7,16 +7,16 @@ The Describe Compiler API is a software library, containing the de-facto compile
 
 ```
 namespace DescribeTranspiler
-	DescribeCompiler
+    DescribeCompiler
 
 namespace DescribeTranspiler.Translators
 
-	HtmlPageTranslator : DescribeUnfoldTranslator
-	HtmlBasicTranslator : DescribeUnfoldTranslator
-	JsonBasicTranslator : DescribeUnfoldTranslator
-	JsonListiaryTranslator : DescribeUnfoldTranslator
-	XmlBasicTranslator : DescribeUnfoldTranslator
-	SqlFileFillTranslator : DescribeUnfoldTranslator
+    HtmlPageTranslator : DescribeUnfoldTranslator
+    HtmlBasicTranslator : DescribeUnfoldTranslator
+    JsonBasicTranslator : DescribeUnfoldTranslator
+    JsonListiaryTranslator : DescribeUnfoldTranslator
+    XmlBasicTranslator : DescribeUnfoldTranslator
+    SqlFileFillTranslator : DescribeUnfoldTranslator
 ```
 
 
@@ -25,17 +25,17 @@ namespace DescribeTranspiler.Translators
 ```
 DescribeCompiler
 
-	// Add your method for logging info here
-	public Action<string> LogInfo;
+    // Add your method for logging info here
+    public Action<string> LogInfo;
 
-	// Add your method for logging errors here
-	public Action<string> LogError;
+    // Add your method for logging errors here
+    public Action<string> LogError;
 
-	// Add your method for logging text here
-	public Action<string> LogText;
+    // Add your method for logging text here
+    public Action<string> LogText;
 
-	// Add your method for logging parser data here
-	public Action<string> LogParserInfo;
+    // Add your method for logging parser data here
+    public Action<string> LogParserInfo;
 ```
 
 
@@ -44,7 +44,7 @@ DescribeCompiler
 ```
 DescribeCompiler
 
-	// Weather to parse only .ds files, or all the files in a directory.
+    // Weather to parse only .ds files, or all the files in a directory.
     public bool PARSE_DS_ONLY = true;
 
     // Weather to parse files in all sub-directories or only in the top directory.
@@ -56,7 +56,7 @@ DescribeCompiler
     // The logging verbosity level
     public LogVerbosity Verbosity get; set;
 
-	// Gets or sets current language to be used during parsing
+    // Gets or sets current language to be used during parsing
     public DescribeVersionName LanguageName get; set;
 
     // Gets or sets current language to be used during parsing
@@ -65,6 +65,56 @@ DescribeCompiler
 
 4. After all this is done, we are ready to compile Describe source code.
 We have a bunch of options to choose from here, both in terms of input and output.
+As for the input, we can parse a single file, or we can parse a folder full of source files - that will, of-course, combine together in a large list. We can provide the input as a file path - ```FileInfo``` / folder path - ```DirectoryInfo``` , or we might provide it in a ```string``` / ```List<string>``` / ```List<SourceCode>``` format - ```SourceCode``` being a simple ```struct``` representing a source code string with a file name.
+As for the output, we can choose from an Unfold and an AST output. We also have the option to output a ```List<DescribeUnfold>```, given that we are parsing a multi-string / multi-file input, which is the same as bulk-parsing single source code files.
+
+```
+    // Translate a folder of Describe source files to an Unfold
+    public bool ParseFolder(DirectoryInfo dirInfo, ref DescribeUnfold unfold)
+
+    // Translate a folder of Describe source files to a list of Unfolds
+    public bool ParseFolder(DirectoryInfo dirInfo, out List<DescribeUnfold> unfolds)
+
+    // Translate a folder of Describe source files to a list of AstScriptureNode
+    public bool ParseFolder(DirectoryInfo dirInfo, out List<AstScriptureNode> roots)
+ 
+    // Parse multiple Describe source code strings to an Unfold
+    public bool ParseStrings(List<SourceCode> sourceCodes, ref DescribeUnfold unfold)
+
+    // Parse multiple Describe source code strings to an Unfold
+    public bool ParseStrings(List<string> sourceCodes, ref DescribeUnfold unfold)
+
+    // Parse multiple Describe source code strings to multiple Unfolds.
+    // This is basically the same as running ParseString multiple times.
+    public bool ParseStrings(List<SourceCode> sourceCodes, out List<DescribeUnfold> unfolds)
+
+    // Parse multiple Describe source code strings to multiple Unfolds.
+    // This is basically the same as running ParseString multiple times.
+    public bool ParseStrings(List<string> sourceCodes, out List<DescribeUnfold> unfolds)
+
+    // Parse multiple Describe source code strings to multiple Unfolds.
+    // This is basically the same as running ParseString multiple times.
+    public bool ParseStrings(List<SourceCode> sourceCodes, out List<AstScriptureNode> roots)
+
+    // Parse multiple Describe source code strings to multiple Unfolds.
+    // This is basically the same as running ParseString multiple times.
+    public bool ParseStrings(List<string> sourceCodes, out List<AstScriptureNode> roots)
+
+    // Parse a Describe source file to an Unfold
+    public bool ParseFile(FileInfo fileInfo, ref DescribeUnfold unfold)
+	   
+    // Parse a Describe source file to an AST
+    public bool ParseFile(FileInfo fileInfo, out AstScriptureNode? root)
+
+    // Parse a Describe source code string to an Unfold
+    public bool ParseString(string source, string filename, ref DescribeUnfold unfold)
+
+    // Parse a Describe source code string to an AST
+    public bool ParseString(string source, string filename, out AstScriptureNode? rootNode)
+```
+
+
+5. Properties
 
 
 ### Examples
