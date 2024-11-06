@@ -66,13 +66,13 @@ DescribeCompiler
     public bool STOP_ON_ERROR = false;
 
     // The logging verbosity level
-    public LogVerbosity Verbosity get; set;
+    public LogVerbosity Verbosity { get; set; }
 
     // Gets or sets current language to be used during parsing
-    public DescribeVersionName LanguageName get; set;
+    public DescribeVersionName LanguageName { get; set; }
 
     // Gets or sets current language to be used during parsing
-    public DescribeVersionNumber LanguageVersion get; set;
+    public DescribeVersionNumber LanguageVersion { get; set; }
 ```
 
 4. After all this is done, we are ready to compile Describe source code.
@@ -136,61 +136,135 @@ The Properties of the DescribeCompiler hold valuable data about the parsing oper
 DescribeCompiler
 
     // Get Compiler log
-    public string Log get; set;
+    public string Log { get; set; }
 	
     // Info
 
     // Get the name of the Compiler that is currently being used
-    public static string CompilerName get;
+    public static string CompilerName { get; }
 
     // Get the version of the Compiler that is currently being used
-    public static string CompilerVersion get;
+    public static string CompilerVersion { get; }
 
     // Get the name of the grammar that is currently loaded in the compiler and will be used for parsing
-    public string GrammarName get;
+    public string GrammarName { get; }
 
     // Get the version of the grammar that is currently loaded in the compiler and will be used for parsing
-    public string GrammarVersion get;
+    public string GrammarVersion { get; }
 
     // Get the name with version of the grammar that is currently loaded in the compiler and will be used for parsing
-    public string GrammarFullName get;
+    public string GrammarFullName { get; }
 
 
     // Statistics
 
     // Get wether the current Transpiler is initialized.
-    public bool IsInitialized get;
+    public bool IsInitialized { get; }
 
     // Get wether the current Transpiler has been used.
-    public bool IsUsed get;
+    public bool IsUsed { get; }
 
     // Gets the number of parsed files in the current operation
-    public int FileCount get;
+    public int FileCount { get; }
 
     // Gets the number of folders parsed in the current operation
-    public int FolderCount get;
+    public int FolderCount { get; }
 
     // Gets the number of files successfully parsed in the current operation
-    public int ParsedFileCount get;
+    public int ParsedFileCount { get; }
 
     // Gets the number of files failed to parse in the current operation
-    public int FailedFileCount get;
+    public int FailedFileCount { get; }
 
     // Gets the number of characters red in the current operation
-    public int CharacterCount get;
+    public int CharacterCount { get; }
 
     // Gets the number of produced tokens in the current operation
-    public int TokenCount get;
+    public int TokenCount { get; }
 
     // Gets the number of parsed reductions in the current operation
-    public int ReductionCount get;
+    public int ReductionCount { get; }
 
     // Gets the number of exceptions thrown in the current operation
-    public int ErrorCount get;
+    public int ErrorCount { get; }
 ```
 
 
-6. The ```DescribeUnfold``` is a kind of a
+6. The ```DescribeUnfold``` is a kind of a data table, represented by that class - it holds the data from the parsed Describe source code, without the specifics like code position, comments or white-spaces between items. It is more compact then a full Abstract Syntax Tree, and easier to work with, but it is not suitable for working with Describe code - like highlighting or code editing.
+
+```
+namespace DescribeParser.Unfold
+
+// Represents the data structure for containing unfolded data, with links and decorators.
+public class DescribeUnfold
+
+    // Gets or sets the parse job object for the Unfold.
+    // This class is used in the parsing process and does not need to be accessed directly.
+    public IDescribeParseJob ParseJob { get; set; }
+
+    //file stats
+
+    // Gets or sets the list of all files.
+    public List<string> AllFiles { get; set; }
+
+    // Gets or sets the list of files that have been parsed successfully.
+    public List<string> ParsedFiles { get; set; }
+
+    // Gets or sets the list of files that have been parsed unsuccessfully.
+    public List<string> FailedFiles { get; set; }
+
+    //main data
+    
+    // Gets or sets the list of primary production IDs.
+    public List<string> PrimaryProductions { get; set; }
+
+    // Gets or sets the dictionary of productions (head item ID - body items ID's).
+    public Dictionary<string, List<string>> Productions { get; set; }
+
+    // Gets or sets the dictionary of translations (item ID - item Text).
+    public Dictionary<string, string> Translations { get; set; }
+
+    // Gets or sets the dictionary of links (item ID - links for that item).
+    public Dictionary<string, List<DescribeLink>> Links { get; set; }
+
+    // Gets or sets the dictionary of decorators (item ID - decorators for that item).
+    public Dictionary<string, List<DescribeDecorator>> Decorators { get; set; }
+
+
+    //main data place inside files
+    
+	// Gets or sets the item/file dictionary (item ID - filenames for that item).
+    public Dictionary<string, List<string>> ItemidFile { get; set; }
+
+    // Gets or sets the production/file dictionary (item ID - filenames for that production).
+    public Dictionary<string, List<string>> ProdidFile { get; set; }
+
+
+// Represents a link structure containing URL, title, and letter information.
+public struct DescribeLink
+
+    // Gets or sets the URL of the link.
+    public string Url { get; set; }
+
+    // Gets or sets the optional title of the link.
+    public string? Title { get; set; }
+
+    // Gets or sets the optional letter associated with the link.
+    public string? Letter { get; set; }
+
+
+// Represents a decorator structure containing name, value, and category information.
+public struct DescribeDecorator
+
+    // Gets or sets the name of the decorator.
+    public string Name { get; set; }
+
+    // Gets or sets the optional value of the decorator.
+    public string? Value { get; set; }
+
+    // Gets or sets the optional category of the decorator.
+    public string? Category { get; set; }
+```
 
 
 ## Links
