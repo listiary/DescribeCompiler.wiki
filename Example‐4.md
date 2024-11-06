@@ -1,4 +1,4 @@
-This example shows how to parse multiple Describe source files in strings to multiple Unfolds and then translate the unfolds to XML documents.
+This example shows how to parse multiple Describe source files in strings to multiple Unfolds and then translate the unfolds to XML documents. Unlike Example-3, we are using filenames here as well.
 
 ### 1. Add a reference
 You can either download the [Visual Studio project](https://github.com/viktorchernev/DescribeCompiler/tree/master/DescribeTranspiler) or the compiled dll file from the last release from [here](https://github.com/viktorchernev/DescribeCompiler/releases/), and reference it in your .Net project.
