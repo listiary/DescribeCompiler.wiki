@@ -21,6 +21,8 @@
 [[API Compiler - How to - Example 5 | Example‐5]]  
 
 [[AWS Compiler - How to| AwsCompiler-how-to]]  
+[[AWS technical overview | AWS-technical-overview]]  
+[[API gateway configuration | Api-gateway-configuration]]  
 ***
 [[output - low | Output‐l]]  
 [[output - medium | Output‐m]]  
