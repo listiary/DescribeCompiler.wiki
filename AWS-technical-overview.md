@@ -1,8 +1,8 @@
-1. Function.cs  
+### 1. Function.cs  
 
 `Function.cs` Contains the `Function` class, which contains our lambda functions. The `APIGatewayProxyRequest` class that goes in those functions is a standard way to get information in the lambda function in C#, for the request used to invoke the function. The `APIGatewayProxyResponse` we output is also standard.
 
-1.1. Lambda functions  
+### 1.1. Lambda functions  
 ```
 public APIGatewayProxyResponse HTranspile_SingleDmlToSingleJson(APIGatewayProxyRequest request, ILambdaContext context)
 public APIGatewayProxyResponse HTranspile_SingleDmlToSingleJsonListiary(APIGatewayProxyRequest request, ILambdaContext context)
@@ -11,7 +11,7 @@ public APIGatewayProxyResponse HTranspile_SingleDmlToSingleHtml(APIGatewayProxyR
 public APIGatewayProxyResponse HTranspile_SingleDmlToSingleHtmlPlain(APIGatewayProxyRequest request, ILambdaContext context)
 ```
 
-1.2. APIGatewayProxyResponse generation  
+### 1.2. APIGatewayProxyResponse generation  
 StatusCode is 200 here. The headers we include indicate that we are sending JSON. 
 The Body is our JSON - the data we output from the lambda function. 
 We get it by converting an `OutputJson` class to JSON, as shown below.
@@ -26,7 +26,7 @@ var response = new APIGatewayProxyResponse
 return response;
 ```
 
-1.3. OutputJson  
+### 1.3. OutputJson  
 This class represents the result of the execution of one of our lambda functions.
 Command - The command we ran - like "parse-file"
 Result - A string like "Success"
@@ -45,13 +45,13 @@ public class OutputJson
 ```
 
 
-2. Folder aws-configs
+### 2. Folder aws-configs
 
 The `aws-configs` folder contains configuration files for all the different lambda functions in the project, for the AWS toolbox.
 The thing is that the AWS tools for Visual Studio offer us a way to publish only one lambda at a time, from within Visual Studio. Within the project containing the lambda function we have a file named `aws-lambda-tools-defaults.json`, (which file has its build action set to none) so when we right click on the project and select `Publish to AWS Lambda...`, the AWS tools extension uses this configuration file to determine what to upload to where. This is why we have a folder full of those configs - when we want to upload a specific function, we simply copy that specific config under the main project and rename it accordingly by removing the prefix (like removing "HTML_PLAIN ").
 
 
-3. FunctionsMain.cs
+### 3. FunctionsMain.cs
 
 Those are the functions that do the transpilation. 
 We currently don't have lambda functions that utilize `CompileMulty` though.
@@ -62,18 +62,18 @@ internal static string? CompileMulty(List<KeyValuePair<string, string>> codes)
 ```
 
 
-4. Datnik.cs
+### 4. Datnik.cs
 
 This static class contains all the data for the current parse job.
 
 
 
-5. FunctionsArguments.cs
+### 5. FunctionsArguments.cs
 
 This static class contains methods for reading data into the Datnik.
 
 
 
-6. FunctionsMessages.cs
+### 6. FunctionsMessages.cs
 
 This static class contains all the methods that has to do with logging messages.
