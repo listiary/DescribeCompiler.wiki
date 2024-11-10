@@ -19,8 +19,13 @@ Also by convention, source files that are not ready to be compiled (aka draft fi
 
 ### Prefixes
 
+* <span style="color:blue">**_._** ```.someSource.ds```</span><br>
+Dot symbol might indicate that the source file is a root one.
+
+<!--
 * <span style="color:blue">**_@_** ```@someSource.ds```</span><br>
 "At" symbol might indicate that the source file is a root one.
+-->
 
 * <span style="color:blue">**_#_** ```#someSource.ds```</span><br>
 hash symbol (aka octothorpe) might indicate that source file is encrypted.
