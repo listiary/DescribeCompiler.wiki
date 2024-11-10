@@ -29,6 +29,8 @@ The underline decorator is a simple decorator used to make an entry underlined.
 * <span style="color:blue">**_striked_** ```{striked}```</span><br>
 The striked decorator is a simple decorator used to add the strike-through CSS effect to an entry.
 
+
+<!--
 * <span style="color:blue">**_style_** ```{style|VALUE}```</span><br>
 The style decorator is a complex decorator used with HTML translators to provide CSS for an entry. Value is a valid CSS string that goes in the style attribute of some item like ```<li>``` or ```<span>```.
 
@@ -37,15 +39,7 @@ The custom decorator is a way to add a user defined decorator. How this is handl
 
 * <span style="color:blue">**_custom_** ```{custom|NAME|VALUE}```</span><br>
 The custom decorator is a way to add a user defined decorator with a value. How this is handled depends on the translator implementing it.
-
-* <span style="color:orange">**_*enlist_** ```{enlist|VALUE}``` *EXPERIMENTAL</span><br>
-The enlist decorator is the list-creating aka placement decorator. It puts an entry in a sibling list. For example ```entry {enlist | refs}``` will create a sibling list ```refs``` and put the entry in it. ```entry {enlist | legend}``` will create a sibling list ```legend``` and put the entry in it.
-
-* <span style="color:orange">**_*shorter_** ```{shorter-1|TEXT}``` *EXPERIMENTAL</span><br>
-The shorter decorator is a content-provider. It provides a shorter version of the entry, so that when the display is too small to display an entry, it does not get cut off, but the shorter version is used instead. There are up to 5 levels available to the user, with ```shorter-1``` being the longest or the least-shortened text and ```shorter-5``` being the most shortened.
-
-* <span style="color:orange">**_*shortest_** ```{shortest-1|TEXT}``` *EXPERIMENTAL</span><br>
-The same as ```shorter``` but in reverse order. There are up to 5 levels available to the user, with ```shortest-1``` being the shortest or the most-shortened text and ```shortest-5``` being the least shortened.
+-->
 
 ***
 Using decorators:  
