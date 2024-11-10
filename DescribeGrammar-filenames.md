@@ -10,10 +10,12 @@ A list of file extentions related to the Describe language and the Describe comp
 * <span style="color:blue">**_.dr_** ```someDraftFile.dr```</span><br>
 Also by convention, source files that are not ready to be compiled (aka draft files) are named with the ```.dr``` or ```.DR``` extension, which stands for "Describe dRaft", and are omitted by the compiler.
 
+<!--
 * <span style="color:blue">**_.dart_** ```someArtifact.dart```</span><br>
 ```.dart``` or ```.DART``` stands for "Describe ARTifact". Those are artifact files for the compiler.
+-->
 
-* <span style="color:blue">**_.dart_** ```someSecret.denc```</span><br>
+* <span style="color:blue">**_.denc_** ```someSecret.denc```</span><br>
 ```.denc``` or ```.DENC``` stands for "Describe ENCrypted". Those files are Describe source code files that have been encrypted.
 
 
