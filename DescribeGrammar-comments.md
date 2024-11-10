@@ -5,8 +5,6 @@ Note that, a colon before two forward slashes `://` will escape the comment. Thi
 Example:  
 ![comments](https://github.com/viktorchernev/DescribeCompiler/assets/72315339/1e25fb7b-b285-4717-abcd-657d75c8d7a4)
 
-***
-_Note - Nesting of comments is not supported, as in most major programming languages._  
   
 ### Links
 [[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-links]]  
