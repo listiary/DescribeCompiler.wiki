@@ -59,4 +59,4 @@ The CLI Transpiler now supports different color themes, via this flag. Expected 
 
 
 ## Links
-[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]
+[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to]]
