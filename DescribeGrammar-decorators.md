@@ -29,6 +29,17 @@ The underline decorator is a simple decorator used to make an entry underlined.
 * <span style="color:blue">**_striked_** ```{striked}```</span><br>
 The striked decorator is a simple decorator used to add the strike-through CSS effect to an entry.
 
+* <span style="color:blue">**_sensitive_** ```{sensitive}```</span><br>
+Entries can be marked as sensitive and productions can as well. When marked as such, nothing happens until we use the cmd switch `censor`. 
+If we do, marked entries are obscured with '?' instead. That is, if the translator supports the feature. Our inbuilt HTML translators do.
+
+* <span style="color:blue">**_secret_** ```{secret}```</span><br>
+Entries can be marked as secret and productions can as well. When marked as such, nothing happens until we use the cmd switch `censor`. 
+If we do, marked entries are replaced with random number of black squares. That is, if the translator supports the feature. Our inbuilt HTML translators do.
+
+* <span style="color:blue">**_hidden_** ```{hidden}```</span><br>
+Entries can be marked as hidden and productions can as well. When marked as such, nothing happens until we use the cmd switch `censor`. 
+If we do, marked entries are replaced with random gibberish text. That is, if the translator supports the feature. Our inbuilt HTML translators do.
 
 <!--
 * <span style="color:blue">**_style_** ```{style|VALUE}```</span><br>
