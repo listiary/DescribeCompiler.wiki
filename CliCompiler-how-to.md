@@ -2,15 +2,15 @@ The Describe Compiler CLI is a text-based app that provides a command line inter
 
 _A list of commands:_
 
-[[help| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-‐-help]]  
-[[parse-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---parse-file]]  
-[[parse-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---parse-folder]]  
-[[encrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---encrypt-file]]  
-[[decrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---decrypt-file]]  
-[[recrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---recrypt-file]]  
-[[encrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---encrypt-folder]]  
-[[decrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---decrypt-folder]]  
-[[recrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to---recrypt-folder]]  
+[[help| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-help]]  
+[[parse-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-parse-file]]  
+[[parse-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-parse-folder]]  
+[[encrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-encrypt-file]]  
+[[decrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-decrypt-file]]  
+[[recrypt-file| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-recrypt-file]]  
+[[encrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-encrypt-folder]]  
+[[decrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-decrypt-folder]]  
+[[recrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-recrypt-folder]]  
 
 
 ## Links
