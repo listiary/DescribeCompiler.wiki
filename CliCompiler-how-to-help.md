@@ -12,4 +12,4 @@ The auto flag specifies that the tool is being invoked from a script or a tool. 
 
 
 ## Links
-[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/Compiler-how-to]]
+[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to]]
