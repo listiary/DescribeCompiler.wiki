@@ -3,7 +3,7 @@ Tag Ids are case sensitive, and should contain alphanumeric characters with lett
 
 ### Public and Private entries
 
-Simply put, public entries can be referenced from other files, while private entries can be referenced only inside lists in the current file. A tag id starting with upper case letter indicates a public item, while a tag id starting with a lower case letter indicates a private item.
+Simply put, public entries can be referenced from other files, while private entries can be referenced only inside lists in the current file. A tag id starting with a dot `.` or containing a dot indicates a public item, while a tag id not containing dots indicates a private item.
 
 ### Addressing schemes 
 
