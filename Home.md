@@ -6,5 +6,6 @@ Second-brain apps and some websites are some of the use cases, although anything
 [[Learn to write Describe code | Grammar-How-To]]<br>
 [[Learn to compile Describe code | Compiler-How-To]]<br>
 <br>
-[Browse Documentation](https://documentation.listiary.com/)<br>
+[Browse the Full Documentation](https://documentation.listiary.com/)<br>
+[Browse the Technical Documentation](https://documentation.listiary.com/language/reference/dev/)<br>
 [Browse the Describe Library](https://library.listiary.com/)
