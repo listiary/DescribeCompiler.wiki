@@ -35,5 +35,5 @@ Dot symbol might indicate that the source file is a root one.
 hash symbol (aka octothorpe) might indicate that source file is encrypted.
 
 ### Links
-[[Next|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-lists]]  
+[[Back|https://github.com/viktorchernev/DescribeCompiler/wiki/Grammar-How-To]]  
 [[Prev|https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-tildes]] 
