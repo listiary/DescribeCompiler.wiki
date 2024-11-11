@@ -2,8 +2,7 @@ The Describe Compiler API is a software library, containing the de-facto compile
 
 
 ### Examples
-The Describe Compiler is very straight-forward to implement.  
-A list of few chosen examples follows:
+The Describe Compiler is very straight-forward to implement. You can just look at some of those examples and adapt one for your needs, or you can continue reading about the overview below. Below is a list of few chosen examples:  
 
 [[ Folder - Unfold - Html Page |Example‐1]]  
 [[ File - Unfold - Json document |Example‐2]]  
