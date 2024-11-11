@@ -21,7 +21,7 @@ Also by convention, source files that are not ready to be compiled (aka draft fi
 
 ### Prefixes
 
-When parsing folders or multiple source files, it’s essential to identify the root entry or entries. Typically, these are the root entries in the root file. But this raises the question: which file is the root one? By convention, the root file is the one that begins with a dot `.`. Without following this convention, we risk inconsistent results, potentially ending up with orphaned lists that don’t appear in the output, as the transpiler may incorrectly choose the wrong list for a root one.   
+When parsing folders or multiple source files, it’s essential to identify the root entry or entries. Typically, these are the root entries in the root file. But this raises the question: which file is the root one? By convention, the root file is the one that begins with a dot `.` Without following this convention, we risk inconsistent results, potentially ending up with orphaned lists that don’t appear in the output, as the transpiler may incorrectly choose the wrong list for a root one.   
 
 * <span style="color:blue">**_._** ```.someSource.ds```</span><br>
 Dot symbol might indicate that the source file is a root one.
