@@ -6,7 +6,7 @@
 _recrypt-folder ENCRYPTED_PATH PLAIN_PATH password=PASSWORD
 [ auto ][ theme=&lt;verb&gt; ]_
 
-The recrypt-folder command is used to change the password of many encrypted describe source files in a folder - '.denc'. First we specify the command, followed by the source folder to be recrypted and the output folder path. Anything after that is optional. (Input and Output paths cannot be the same)
+The recrypt-folder command is used to change the password of many encrypted describe source files in a folder - '.denc'. First we specify the command, followed by the source folder to be recrypted and the output folder path. Any arguments after these are optional. (Input and Output paths cannot be the same)
 
 * <span style="color:blue">**_password_**</span><br>
 The  password that will be used to recrypt the file.
