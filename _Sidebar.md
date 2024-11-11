@@ -39,6 +39,9 @@
 [[Grammar - Dot Notation | DescribeGrammar-dot-notation]]  
 [[Grammar - Tildes | DescribeGrammar-tildes]]  
 [[Grammar - Files | DescribeGrammar-filenames]]  
+
+[[Grammar (deprecated) - Slash Notation | https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-slash-notation ]]  
+[[Grammar (deprecated) - Delimiter Mode | https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-delimiter-mode ]]  
 ***
 <!-- [[Grammar - Files | DescribeGrammar-slash-notation]]  -->
 <!-- [[Grammar - Files | DescribeGrammar-delimiter-mode]]  -->
