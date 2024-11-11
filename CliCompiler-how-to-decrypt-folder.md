@@ -6,7 +6,7 @@
 _decrypt-folder ENCRYPTED_PATH PLAIN_PATH password=PASSWORD
 [ auto ][ theme=&lt;verb&gt; ]_
 
-The decrypt-folder command is used to decrypt a folder full of encrypted Describe source files '.denc' to a folder of plaintext describe source files - '.ds'. First we specify the command, followed by the folder to be decrypted and the output folder path. Anything after that is optional. (Input and Output paths cannot be the same)
+The decrypt-folder command is used to decrypt a folder full of encrypted Describe source files '.denc' to a folder of plaintext describe source files - '.ds'. First we specify the command, followed by the folder to be decrypted and the output folder path. Any arguments after these are optional. (Input and Output paths cannot be the same)
 
 * <span style="color:blue">**_password_**</span><br>
 The  password that will be used to decrypt the files.
