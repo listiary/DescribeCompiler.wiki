@@ -13,7 +13,7 @@ _parse-folder PARSE_PATH RESULT_PATH
 [ beautify=&lt;verb&gt; ][ verbosity=&lt;verb&gt; | log-verbosity=&lt;verb&gt; ]
 [ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=&lt;verb&gt; ][ censor ][ auto ]_
 
-The parse-folder command is used to parse a directory full of Describe source files (.ds files). First we specify the command, followed by the source directory to be parsed and the output file path. Anything after that is optional.
+The parse-folder command is used to parse a directory full of Describe source files (.ds files). First we specify the command, followed by the source directory to be parsed and the output file path. Any arguments after these are optional. If the output file path we have specified is a path to an existing file, that file will be overwritten.
 
 * <span style="color:blue">**_dsonly_**</span><br>
 Whether to omit files that are not Describe source files (.DS). ```true``` or ```false```. Default is true.
