@@ -13,9 +13,9 @@ _A list of commands:_
 [[recrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-recrypt-folder]]  
 
 ### Screenshots
-[[ CLI - Low verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]] 
-[[ CLI - Medium verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]] 
-[[ CLI - High verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]] 
+[[ CLI - Low verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
+[[ CLI - Medium verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
+[[ CLI - High verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
 [[ CLI - Themes | https://github.com/viktorchernev/DescribeCompiler/wiki/output-themes]]  
 
 ## Links
