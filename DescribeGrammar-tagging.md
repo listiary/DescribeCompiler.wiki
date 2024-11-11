@@ -9,7 +9,7 @@ Simply put, public entries can be referenced from other files, while private ent
 
 It wouldn't make a whole lot of sense to have large describe lists in single files, and users often compile many files contained in many folders to one list. The question that arises then, is how to refer to an id in another file in a convenient manner? This is what addressing schemes are for.
 
-The current addressing scheme in Describe is called "dot notation". The idea here is to use namespaces to form complex dot "." separated ids for the public lists. Instead of writing long ids, we use the namespace directive to set the namespace we are in, and that namespace is then added as prefix to every id that that starts with a dot. Look the example in the section on dot notation.
+The current addressing scheme in Describe is called "dot notation". The idea here is to use namespaces to form complex dot "." separated ids for the public lists. Instead of writing long ids, we use the namespace directive to set the namespace we are in, and that namespace is then added as prefix to every id that that starts with a dot. Look the example in the section on [[dot notation | https://github.com/viktorchernev/DescribeCompiler/wiki/DescribeGrammar-dot-notation]].
 
 An older scheme exists, that is deprecated and cannot be used. It was called "slash notation", and it is the idea that we can prefix tag ids with their filename or file-path, using forward slashes. It has number of issues and has been discontinued. <!-- but can be reimplemented in the future if the need arises. -->
 
