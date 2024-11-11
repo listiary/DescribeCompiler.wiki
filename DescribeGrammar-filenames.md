@@ -1,8 +1,8 @@
-Like other programming languages, Describe has file extensions associated with different files. Some file prefixes might also be utilised as well.
+Like other programming languages, Describe has file extensions associated with different files. Some file prefixes might also be utilized as well.
 
 
 ### Extentions
-A list of file extentions related to the Describe language and the Describe compiler follows:
+A list of file extensions related to the Describe language and the Describe compiler follows:
 
 * <span style="color:blue">**_.ds_** ```someFile.ds```</span><br>
 ```.ds``` or ```.DS```, by convention, is the extention for describe source files. It stands for "Describe Scripture". By default, the compiler will read only files with those extensions, and ignore others. 
