@@ -77,3 +77,6 @@ This static class contains methods for reading data into the Datnik.
 ### 6. FunctionsMessages.cs
 
 This static class contains all the methods that has to do with logging messages.
+
+## Links
+[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/AwsCompiler-how-to]]
