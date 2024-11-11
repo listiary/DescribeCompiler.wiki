@@ -12,7 +12,9 @@ _A list of commands:_
 [[decrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-decrypt-folder]]  
 [[recrypt-folder| https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to-recrypt-folder]]  
 
-### Screenshots
+### Screenshots  
+These are some screenshots of the CLI tool running.  
+
 [[ CLI - Low verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
 [[ CLI - Medium verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
 [[ CLI - High verbosity | https://github.com/viktorchernev/DescribeCompiler/wiki/Output%E2%80%90l]]  
