@@ -6,7 +6,7 @@
 _recrypt-file ENCRYPTED_PATH PLAIN_PATH password=PASSWORD
 [ auto ][ theme=&lt;verb&gt; ]_
 
-The recrypt-file command is used to change the password of an encrypted describe source file - '.denc'. First we specify the command, followed by the source file to be recrypted and the output file path, that should end with ".denc" file extension, if we plan on parsing the file. Anything after that is optional. (Input and Output paths cannot be the same)
+The recrypt-file command is used to change the password of an encrypted describe source file - '.denc'. First we specify the command, followed by the source file to be recrypted and the output file path, that should end with ".denc" file extension, if we plan on parsing the file. Any arguments after these are optional. (Input and Output paths cannot be the same)
 
 * <span style="color:blue">**_password_**</span><br>
 The  password that will be used to recrypt the file.
