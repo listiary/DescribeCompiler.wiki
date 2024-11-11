@@ -10,7 +10,7 @@ _parse-file PARSE_PATH RESULT_PATH
 [ language-version=&lt;verb&gt; | lang-ver=&lt;verb&gt; ][ translator=(TARGET_LANGUAGE|TRANSLATOR_NAME) ]
 [ beautify=&lt;verb&gt; ][ verbosity=&lt;verb&gt; | log-verbosity=&lt;verb&gt; ][ logfile=LOG_PATH | log-file=LOG_PATH ][ theme=&lt;verb&gt; ][ censor ][ auto ]_
 
-The parse-file command is used to parse a single file. First we specify the command - ```parse-file```, followed by the source file to be parsed and the output file path. Anything after that is optional. If the output file path we specify is an existing file, it will be overwritten.
+The parse-file command is used to parse a single file. First we specify the command - ```parse-file```, followed by the source file to be parsed and the output file path. Any arguments after these are optional. If the output file path we have specified is a path to an existing file, that file will be overwritten.
 
 * <span style="color:blue">**_input-password_**</span><br>
 The Describe Transpiler Cli v1.0 now supports working with encrypted files. The ```input-password``` is used to provide a password that will be used to decrypt an encrypted source file ('.denc') before trying to parse it (Which will fail if the password is incorrect or if the file has been encrypted with a different tool that uses incompatible encryption algorithm/implementation).
