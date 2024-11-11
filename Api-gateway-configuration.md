@@ -35,4 +35,4 @@ Just a word of caution about AWS - be very careful how you set up your budgets, 
 	You can configure CORS, under "Develop > CORS".
 
 ## Links
-[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/CliCompiler-how-to]]
+[[Back | https://github.com/viktorchernev/DescribeCompiler/wiki/AwsCompiler-how-to]]
